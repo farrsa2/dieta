@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-18T21:15:29.856Z",
+  "generated_at": "2026-11-28T05:53:13.937Z",
   "timezone": "Europe/Madrid",
   "window": {
     "inicio": "2026-11-19",
@@ -31,193 +31,209 @@
     }
   },
   "shopping": {
-    "titulo": "Almu + Fran · jueves 19 cena a lunes 23 cena · noviembre 2026",
-    "list_id": "COMPRA_20261119_CENA_20261123_CENA",
+    "titulo": "Almu + Fran · sábado 28 desayuno a martes 1 cena · sin comida domingo 29",
+    "list_id": "COMPRA_20261128_DESAYUNO_20261201_CENA_SIN_D29_COMIDA",
     "dias": [
-      "J19",
-      "V20",
-      "S21",
-      "D22",
-      "L23"
+      "S28",
+      "D29",
+      "L30",
+      "M01"
     ],
-    "csv": "Fruta de temporada | Aproximadamente 2,5 kg | 2200 g;V20 S21 D22 L23\nKiwi | 4–6 piezas según tamaño | 240 g;V20 S21 D22 L23\nCiruelas | 2–4 piezas según tamaño | 120 g;V20 S21 D22 L23\nPatata | Comprar al menos 1,1 kg | 1060 g;V20 L23\nCalabaza | Una porción de unos 300 g | 260 g;J19\nZanahoria | 2 unidades pequeñas aproximadamente | 220 g;J19 L23\nTomate fresco | Unos 350 g | 305 g;V20 S21 D22 L23\nCebolla | 2 unidades medianas aproximadamente | 210 g;S21 D22 L23\nPimiento | Unos 200 g | 200 g;S21 D22\nLechuga | Unos 90 g | 90 g;S21\nCogollos | Comprar unos 320 g | 320 g;V20\nRábanos | Un manojo pequeño | 70 g;S21\nChampiñones | Una bandeja pequeña | 120 g;S21\nCalabacín | 1 pequeño | 110 g;D22\nGuisantes | Bolsa pequeña | 110 g;L23\nJamón serrano | Paquete pequeño | 60 g;V20 L23\nJamón York | Paquete al menos 205 g | 205 g;V20 S21 D22 L23\nHamburguesa de ternera | 180 g Almu + 80 g Fran | 260 g;J19\nLomo de cerdo | 100 g Almu + 145 g Fran | 245 g;L23\nSalmón | Aproximadamente 350 g para compra (340 g netos en desglose) | 340 g;V20\nSepia | Comprar unos 600 g | 555 g;S21 D22\nAlmejas frescas | Comprar unos 200 g | 155 g;D22\nGambas | Comprar unos 200 g | 155 g;D22\nAnchoas en conserva | Conserva, 80 g escurridos | 80 g;V20\nHuevo | Orientativo 12–14 huevos, según tamaño | 655 g;V20 D22 L23\nYogur natural desnatado | 5 unidades de 125 g | 625 g;V20 S21 L23\nQueso de Burgos | Un envase pequeño | 120 g;S21 D22\nQueso rallado | Un envase pequeño | 45 g;S21\nPan integral | Un envase de unos 500 g | 380 g;V20 S21 D22 L23\nCereales Corn Flakes | Caja estándar | 210 g;V20 S21 D22 L23\nCopos de avena | Al menos 180 g | 180 g;V20 S21 D22 L23\nTortas de maíz | Un paquete de 120 g o más | 120 g;V20 S21 D22 L23\nTortellini | Paquete de 300 g o más | 300 g;S21\nArroz | 250–500 g en envase | 260 g;D22\nHarina de trigo | 30 g (solo si no hay en casa) | 30 g;D22\nAtún en conserva | 150 g escurridos, comprobar peso neto | 150 g;L23\nAceitunas verdes | Un bote pequeño | 30 g;S21\n",
+    "csv": "Fruta de temporada | Comprar aproximadamente 1,8 kg | 1600 g;S28 D29 L30 M01\nKiwi | Unas 4 unidades según tamaño | 240 g;S28 D29 L30 M01\nCiruelas | 2–4 unidades según tamaño | 120 g;S28 D29 L30 M01\nPatata | Comprar 1 kg | 855 g;S28 L30\nTomate fresco | Comprar unos 450 g | 380 g;S28 D29 L30 M01\nCebolla | Comprar unos 400 g (2–3 unidades) | 364 g;S28 D29 L30 M01\nPimiento | 287 g cuantificados, además de 1 rojo + 1 verde del tabulé | 287 g;S28 D29 M01\nCalabacín | 1 pequeño, al menos 110 g | 110 g;S28\nZanahoria | 110 g para la crema + 1 unidad para el tabulé | 110 g;S28\nJamón York | Paquete de al menos 130 g | 130 g;S28 D29 L30 M01\nJamón serrano | Paquete de al menos 90 g | 90 g;L30 M01\nHamburguesa de ternera | 260 g en total (180 g Almu + 80 g Fran, referencia aprobada) | 260 g;S28\nPechuga de pollo | Comprar unos 500 g | 497 g;L30 M01\nTacos de pollo (preparado de Almu) | 125 g, producto separado de la pechuga fresca | 125 g;M01\nSepia | Comprar unos 400 g | 380 g;D29\nHuevo | 120 g útiles, orientativamente 2 huevos grandes | 120 g;S28\nQueso de Burgos | Un envase de al menos 160 g | 160 g;S28 D29 M01\nQueso cheddar | 50 g orientativos para dos bocadillos | 50 g;S28\nPan integral / tostadas | Comprar unos 600 g | 545 g;S28 D29 L30 M01\nPan para bocadillo de hamburguesa | 180 g orientativos (dos raciones de 90 g) | 180 g;S28\nPan sin gluten | 50 g para los tacos de Almu | 50 g;M01\nCereales Corn Flakes | 180 g | 180 g;S28 D29 L30 M01\nCopos de avena | 180 g | 180 g;S28 D29 L30 M01\nTortas de maíz | 120 g | 120 g;S28 D29 L30 M01\nAtún en conserva | 55 g escurridos | 55 g;L30\nQuinoa | 1 vaso para el tabulé | 1 vaso;M01\nCaldo de verduras | 2 vasos + 2 o 3 cucharadas para el aliño | 2 vasos + 2–3 cucharadas;M01\nPimiento rojo | 1 unidad para el tabulé, además del pimiento cuantificado en otros platos | 1 unidad;M01\nPimiento verde | 1 unidad para el tabulé, además del pimiento cuantificado en otros platos | 1 unidad;M01\nZanahoria para tabulé | 1 unidad | 1 unidad;M01\nCebolleta | 1 unidad no muy grande | 1 unidad;M01\nVinagre blanco | 1 o 2 cucharadas; solo si falta en casa | 1–2 cucharadas;M01\nPasas | 1 puñadito | 1 puñadito;M01\nMenta fresca / salsa de menta | Unas hojas o 1 cucharadita de salsa de menta | cantidad doméstica;M01\nCurry | Cantidad no indicada; solo si falta en casa | sin gramos;L30\nRomero | Cantidad no indicada; solo si falta en casa | sin gramos;L30\nAjo | Cantidad no indicada; solo si falta en casa | sin gramos;S28\nHierbas aromáticas | Cantidad no indicada; solo si faltan en casa | sin gramos;S28\nPimienta negra | Cantidad no indicada; solo si falta en casa | sin gramos;S28\n",
     "uses": {
       "Fruta de temporada": [
-        "V20 · Fruta y postres individuales",
-        "S21 · Fruta y postres individuales",
-        "D22 · Fruta y postres individuales",
-        "L23 · Fruta y postres individuales"
+        "S28 · Media mañana de Fran",
+        "S28 · Merienda",
+        "D29 · Media mañana de Fran",
+        "D29 · Merienda",
+        "L30 · Media mañana de Fran",
+        "L30 · Merienda",
+        "M01 · Media mañana de Fran",
+        "M01 · Merienda"
       ],
       "Kiwi": [
-        "V20 · Kiwi del desayuno",
-        "S21 · Kiwi del desayuno",
-        "D22 · Kiwi del desayuno",
-        "L23 · Kiwi del desayuno"
+        "S28 · Desayuno de Almu",
+        "D29 · Desayuno de Almu",
+        "L30 · Desayuno de Almu",
+        "M01 · Desayuno de Almu"
       ],
       "Ciruelas": [
-        "V20 · Ciruelas del desayuno",
-        "S21 · Ciruelas del desayuno",
-        "D22 · Ciruelas del desayuno",
-        "L23 · Ciruelas del desayuno"
+        "S28 · Desayuno de Fran",
+        "D29 · Desayuno de Fran",
+        "L30 · Desayuno de Fran",
+        "M01 · Desayuno de Fran"
       ],
       "Patata": [
-        "V20 · Patatas al horno, ensalada con atún y jardinera",
-        "L23 · Patatas al horno, ensalada con atún y jardinera"
-      ],
-      "Calabaza": [
-        "J19 · Crema de calabaza y zanahoria"
-      ],
-      "Zanahoria": [
-        "J19 · Crema de calabaza y zanahoria / jardinera",
-        "L23 · Crema de calabaza y zanahoria / jardinera"
+        "S28 · Patatas guisadas",
+        "S28 · Crema de verduras (base histórica)",
+        "L30 · Patatas al horno"
       ],
       "Tomate fresco": [
-        "V20 · Tostadas, bocadillos y ensalada mixta",
-        "S21 · Tostadas, bocadillos y ensalada mixta",
-        "D22 · Tostadas, bocadillos y ensalada mixta",
-        "L23 · Tostadas, bocadillos y ensalada mixta"
+        "S28 · Patatas guisadas",
+        "S28 · Crema de verduras (base histórica)",
+        "D29 · Desayuno de Fran",
+        "D29 · Verduras asadas",
+        "L30 · Media mañana",
+        "M01 · Media mañana de Almu"
       ],
       "Cebolla": [
-        "S21 · Tortellini, arroz a la marinera y jardinera",
-        "D22 · Tortellini, arroz a la marinera y jardinera",
-        "L23 · Tortellini, arroz a la marinera y jardinera"
+        "S28 · Patatas guisadas",
+        "D29 · Verduras asadas",
+        "L30 · Pollo al curry",
+        "M01 · Tacos de pollo"
       ],
       "Pimiento": [
-        "S21 · Ensalada mixta y crepes vegetarianos",
-        "D22 · Ensalada mixta y crepes vegetarianos"
-      ],
-      "Lechuga": [
-        "S21 · Ensalada mixta con sepia"
-      ],
-      "Cogollos": [
-        "V20 · Ensalada de cogollos y anchoas"
-      ],
-      "Rábanos": [
-        "S21 · Ensalada mixta con sepia"
-      ],
-      "Champiñones": [
-        "S21 · Tortellini con champiñones"
+        "S28 · Patatas guisadas",
+        "D29 · Verduras asadas",
+        "M01 · Tacos de pollo"
       ],
       "Calabacín": [
-        "D22 · Crepes vegetarianos"
+        "S28 · Crema de verduras (base histórica)"
       ],
-      "Guisantes": [
-        "L23 · Verduras a la jardinera"
-      ],
-      "Jamón serrano": [
-        "V20 · Tostada con jamón serrano",
-        "L23 · Tostada con jamón serrano"
+      "Zanahoria": [
+        "S28 · Crema de verduras (base histórica)"
       ],
       "Jamón York": [
-        "V20 · Bocadillos, tostadas y tortellini",
-        "S21 · Bocadillos, tostadas y tortellini",
-        "D22 · Bocadillos, tostadas y tortellini",
-        "L23 · Bocadillos, tostadas y tortellini"
+        "S28 · Media mañana de Almu",
+        "D29 · Media mañana de Almu",
+        "L30 · Media mañana de Fran",
+        "M01 · Desayuno de Fran"
+      ],
+      "Jamón serrano": [
+        "L30 · Media mañana de Almu",
+        "M01 · Media mañana de Fran"
       ],
       "Hamburguesa de ternera": [
-        "J19 · Hamburguesa a la plancha"
+        "S28 · Bocadillos de hamburguesa"
       ],
-      "Lomo de cerdo": [
-        "L23 · Lomo a la plancha"
+      "Pechuga de pollo": [
+        "L30 · Pollo al curry",
+        "M01 · Tacos de pollo"
       ],
-      "Salmón": [
-        "V20 · Salmón a la plancha"
+      "Tacos de pollo (preparado de Almu)": [
+        "M01 · Tacos de pollo"
       ],
       "Sepia": [
-        "S21 · Ensalada mixta con sepia y arroz a la marinera",
-        "D22 · Ensalada mixta con sepia y arroz a la marinera"
-      ],
-      "Almejas frescas": [
-        "D22 · Arroz a la marinera"
-      ],
-      "Gambas": [
-        "D22 · Arroz a la marinera"
-      ],
-      "Anchoas en conserva": [
-        "V20 · Ensalada de cogollos y anchoas"
+        "D29 · Sepia a la plancha"
       ],
       "Huevo": [
-        "V20 · Tortilla, crepes y ensalada de patatas",
-        "D22 · Tortilla, crepes y ensalada de patatas",
-        "L23 · Tortilla, crepes y ensalada de patatas"
-      ],
-      "Yogur natural desnatado": [
-        "V20 · Yogur de cena",
-        "S21 · Yogur de cena",
-        "L23 · Yogur de cena"
+        "S28 · Huevos escalfados"
       ],
       "Queso de Burgos": [
-        "S21 · Merienda de Fran",
-        "D22 · Merienda de Fran"
+        "S28 · Merienda de Fran",
+        "D29 · Merienda de Fran",
+        "M01 · Media mañana de Almu"
       ],
-      "Queso rallado": [
-        "S21 · Tortellini con champiñones"
+      "Queso cheddar": [
+        "S28 · Dos bocadillos de hamburguesa (estimación)"
       ],
-      "Pan integral": [
-        "V20 · Tostadas, bocadillos y pan de la cena",
-        "S21 · Tostadas, bocadillos y pan de la cena",
-        "D22 · Tostadas, bocadillos y pan de la cena",
-        "L23 · Tostadas, bocadillos y pan de la cena"
+      "Pan integral / tostadas": [
+        "S28 · Media mañana de Almu",
+        "D29 · Desayuno de Fran",
+        "D29 · Media mañana de Almu",
+        "L30 · Media mañana",
+        "L30 · Tostadas integrales con atún",
+        "M01 · Desayuno de Fran",
+        "M01 · Media mañana",
+        "M01 · Tacos de pollo de Fran"
+      ],
+      "Pan para bocadillo de hamburguesa": [
+        "S28 · Dos bocadillos de hamburguesa (estimación)"
+      ],
+      "Pan sin gluten": [
+        "M01 · Tacos de pollo de Almu"
       ],
       "Cereales Corn Flakes": [
-        "V20 · Cereales del desayuno",
-        "S21 · Cereales del desayuno",
-        "D22 · Cereales del desayuno",
-        "L23 · Cereales del desayuno"
+        "S28 · Desayuno",
+        "D29 · Desayuno de Almu",
+        "L30 · Desayuno",
+        "M01 · Desayuno de Almu"
       ],
       "Copos de avena": [
-        "V20 · Avena del desayuno",
-        "S21 · Avena del desayuno",
-        "D22 · Avena del desayuno",
-        "L23 · Avena del desayuno"
+        "S28 · Desayuno",
+        "D29 · Desayuno de Almu",
+        "L30 · Desayuno",
+        "M01 · Desayuno de Almu"
       ],
       "Tortas de maíz": [
-        "V20 · Media mañana y merienda de Fran",
-        "S21 · Media mañana y merienda de Fran",
-        "D22 · Media mañana y merienda de Fran",
-        "L23 · Media mañana y merienda de Fran"
-      ],
-      "Tortellini": [
-        "S21 · Tortellini con champiñones"
-      ],
-      "Arroz": [
-        "D22 · Arroz a la marinera"
-      ],
-      "Harina de trigo": [
-        "D22 · Crepes vegetarianos"
+        "S28 · Media mañana de Fran",
+        "D29 · Media mañana de Fran",
+        "L30 · Merienda de Fran",
+        "M01 · Merienda de Fran"
       ],
       "Atún en conserva": [
-        "L23 · Ensalada de patatas y atún"
+        "L30 · Tostadas integrales con atún"
       ],
-      "Aceitunas verdes": [
-        "S21 · Ensalada mixta con sepia"
+      "Quinoa": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Caldo de verduras": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Pimiento rojo": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Pimiento verde": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Zanahoria para tabulé": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Cebolleta": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Vinagre blanco": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Pasas": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Menta fresca / salsa de menta": [
+        "M01 · Tabulé de quinoa"
+      ],
+      "Curry": [
+        "L30 · Pollo al curry"
+      ],
+      "Romero": [
+        "L30 · Patatas al horno"
+      ],
+      "Ajo": [
+        "S28 · Patatas guisadas"
+      ],
+      "Hierbas aromáticas": [
+        "S28 · Patatas guisadas"
+      ],
+      "Pimienta negra": [
+        "S28 · Patatas guisadas"
       ]
     },
     "retailer_plan": {
       "status": "pendiente",
       "items": {}
     },
-    "estado": "CARGADA_A_DESARROLLO_POR_SOLICITUD_EXPRESA_CON_DUDAS_AGRUPADAS",
+    "estado": "CARGADA_POR_SOLICITUD_EXPRESA_SIN_REVISION_DIARIA",
     "periodo": {
-      "inicio": "2026-11-19",
-      "inicio_toma": "Cena",
-      "fin": "2026-11-23",
-      "fin_toma": "Cena"
+      "inicio": "2026-11-28",
+      "inicio_toma": "Desayuno",
+      "fin": "2026-12-01",
+      "fin_toma": "Cena",
+      "exclusiones": [
+        "2026-11-29 · Comida completa"
+      ]
     },
     "notas": [
-      "La lista se ha calculado con el menú y las raciones históricas de los cuadros de 19 de noviembre a 2 de diciembre aprobados.",
-      "J19 solo cena, V20–L23 cinco tomas; sin café, leche, aceites ni sal.",
-      "Por petición expresa se omite validación día a día y las dudas se presentan al final.",
-      "La lista anterior COMPRA_20261115_CENA_20261120_CENA permanece intacta, con sus marcas de compra en Supabase.",
-      "No se descuentan existencias físicas por desconocer cantidades restantes de una compra anterior marcada como completa.",
-      "Ajo del arroz a la marinera no añadido porque consta ya disponible en casa.",
-      "Salmón: ración 350 g total, ingrediente histórico neto 340 g.",
-      "Crepes vegetarianos: receta conjunta (huevo 290 g, pimiento 110 g, calabacín 110 g, harina 30 g), raciones individuales pendientes.",
-      "Fruta y yogures adicionales de pautas históricas, podrían requerir ajuste.",
-      "Equivalencias comerciales orientativas; conservar gramos como dato principal."
+      "Se incluye desde el desayuno del sábado 28/11/2026 hasta la cena del martes 01/12/2026.",
+      "La comida completa del domingo 29/11/2026 queda excluida por indicación expresa del usuario.",
+      "Café, cualquier leche, aceite/AOVE y sal excluidos.",
+      "La crema de verduras del sábado se calcula con la referencia histórica del puré: patata 180 g, calabacín 110 g, zanahoria 110 g y tomate 90 g.",
+      "Bocadillos de hamburguesa: carne 260 g según ración ya aprobada; pan 180 g y cheddar 50 g son estimaciones de compra para dos bocadillos, no nueva prescripción nutricional.",
+      "Tostadas con atún del lunes: referencia histórica conjunta 95 g de pan + 55 g de atún; no se añaden yogur ni fruta porque el menú vigente no los incluye en esa cena.",
+      "Tabulé del martes: ingredientes de la receta archivada se conservan en medidas domésticas; no se convierten a gramos.",
+      "Tacos del martes: preparado de Almu 125 g se compra por separado; pechuga fresca 247 g + pimiento 72 g + cebolla 24 g + pan sin gluten 50 g + pan integral 70 g. Quedan diferencias históricas de 5 g en Almu y 7 g en Fran sin atribuir.",
+      "No se descuentan existencias domésticas porque no se conoce el stock actual."
     ],
-    "referencia_compra": "COMPRA_20261119_CENA_20261123_CENA_20261118_215349.md",
-    "nota_usos": "Cada entrada de uses identifica día y preparación sin modificar la dieta original."
+    "referencia_compra": "COMPRA_20261128_DESAYUNO_20261201_CENA_SIN_D29_COMIDA_20261128_065313.md",
+    "nota_usos": "Usos vinculados por fecha. D29 Comida no aparece en ninguna línea."
   },
   "recipes": {
     "ensalada_patatas_atun": {
