@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T19:43:03.847Z",
+  "generated_at": "2026-12-11T19:43:22.471Z",
   "timezone": "Europe/Madrid",
   "window": {
     "inicio": "2026-12-12",
@@ -105,7 +105,9 @@
     },
     "patatas_horno": {
       "nombre": "Patatas al horno",
-      "elaboracion": "Cortar las patatas en rodajas finas, disponerlas en una fuente, aromatizar y hornear hasta que estén doradas."
+      "elaboracion": "Cortar las patatas en rodajas finas, disponerlas en una fuente, aromatizar y hornear hasta que estén doradas.",
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "pure_verduras": {
       "nombre": "Puré de verduras",
@@ -135,18 +137,24 @@
     },
     "garbanzos_arroz": {
       "nombre": "Garbanzos con arroz",
-      "elaboracion": "Cocer los garbanzos, añadir el arroz y terminar con un sofrito de cebolla y ajo."
+      "elaboracion": "Cocer los garbanzos, añadir el arroz y terminar con un sofrito de cebolla y ajo.",
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "ensalada_mixta_ii": {
       "nombre": "Ensalada mixta II",
       "elaboracion": "Mezclar tomate, lechuga, apio, pimiento y pepino y aliñar.",
       "aliases": [
         "Ensalada mixta II"
-      ]
+      ],
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "salmon_plancha": {
       "nombre": "Salmón a la plancha",
-      "elaboracion": "Cocinar el salmón en la plancha bien caliente."
+      "elaboracion": "Cocinar el salmón en la plancha bien caliente.",
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "judias_almendras": {
       "nombre": "Judías verdes con almendras",
@@ -174,14 +182,18 @@
       "elaboracion": "Asar pimiento, tomate y cebolla al horno y condimentar al servir.",
       "aliases": [
         "Verduras asadas"
-      ]
+      ],
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "macarrones_atun": {
       "nombre": "Macarrones con atún",
       "elaboracion": "Hervir la pasta, mezclar con tomate y atún y servir.",
       "aliases": [
         "Macarrones"
-      ]
+      ],
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "crepes_vegetarianos": {
       "nombre": "Crepes vegetarianos",
@@ -229,7 +241,9 @@
     },
     "tortilla_francesa": {
       "nombre": "Tortilla francesa",
-      "elaboracion": "Batir el huevo y cuajar en sartén al gusto."
+      "elaboracion": "Batir el huevo y cuajar en sartén al gusto.",
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "tabouleh_quinoa": {
       "nombre": "Tabouleh de quinoa",
@@ -249,7 +263,9 @@
       "elaboracion": "Lavar bien la quinoa para eliminar la saponina. Tostarla brevemente, añadir 2 vasos de caldo y cocer a hervor ligero unos 15 minutos. Saltear las verduras unos 5 minutos. Preparar el aliño con el resto del caldo, vinagre, menta y pasas. Refrescar la quinoa y mezclar con las verduras y el aliño.",
       "aliases": [
         "Tabouleh de quinoa"
-      ]
+      ],
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "palmera_hojaldre_chocolate": {
       "nombre": "Palmeras grandes de hojaldre con chocolate",
@@ -315,7 +331,9 @@
       "aliases": [
         "Jardinera",
         "Verduras a la jardinera"
-      ]
+      ],
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00."
     },
     "lentejas_arroz": {
       "nombre": "Lentejas con arroz",
@@ -586,9 +604,9 @@
     },
     "semana00_tacos_pollo": {
       "nombre": "Tacos de pollo · SEMANA 00",
-      "fuente": "Receta archivada; cantidades individuales extraídas del Cuadro 02 aprobado de SEMANA 00",
+      "fuente": "Receta archivada · repetición de SEMANA 00 (31/08–06/09/2026)",
       "elaboracion": "Preparar los tacos con pollo, pan sin gluten, pimiento y cebolla según la pauta.",
-      "nota": "Esta repetición emplea las porciones originales de SEMANA 00 para ambos; no aplica el ajuste de Fran de noviembre de 2026."
+      "nota": "Cantidades individuales de este periodo extraídas de los cuadros originales de SEMANA 00. No se aplica la adaptación posterior de tacos de noviembre de 2026."
     }
   },
   "calendario_21_dias": {
