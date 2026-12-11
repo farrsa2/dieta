@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-11T19:56:50.147Z",
+  "generated_at": "2026-12-11T20:00:50.206Z",
   "timezone": "Europe/Madrid",
   "window": {
     "inicio": "2026-12-12",
@@ -43,362 +43,336 @@
       "V18",
       "S19"
     ],
-    "csv": "Aceitunas negras | 45 g | 45 g;J17\nAceitunas verdes | 15 g | 15 g;M15\nAjo | 20 g | 20 g;S12 S19\nAlmejas | 140 g | 140 g;S12 S19\nApio | 120 g | 120 g;D13 X16\nArroz | 330 g | 330 g;D13\nAtún en conserva | Incluye 260 g estimados del sábado 12 | 450 g;S12 D13 L14 M15 J17\nBacalao | 340 g | 340 g;S12 S19\nCalabacín | 750 g | 750 g;S12 S19\nCalabaza | 530 g | 530 g;S12 X16\nCebolla | 670 g | 670 g;S12 L14 M15 X16 J17 S19\nCereales Corn Flakes | 120 g | 120 g;S12 L14 V18 S19\nCereales Special K | 90 g | 90 g;S12 D13 S19\nCiruelas | 125 g | 125 g;S19\nCopos de avena | 210 g | 210 g;S12 D13 L14 S19\nFabada preparada | 800 g, dos raciones orientativas | 800 g;V18\nFiambre de pavo | Para sándwiches, distinto de pechuga fresca | 245 g;S12 L14 M15 X16 J17 V18 S19\nFruta de temporada | Suplementos, sin ciruelas ni pasas de receta | 3140 g;S12 D13 L14 M15 X16 J17 V18 S19\nGuisantes | 430 g | 430 g;L14 M15\nHuevo | 560 g | 560 g;D13 X16 J17\nJamón serrano | 330 g | 330 g;D13 L14 M15 X16 V18\nJamón York | 200 g | 200 g;S12 L14 M15 X16 V18 S19\nLechuga | 350 g | 350 g;S12 D13 L14 M15 X16 J17 V18 S19\nLomo embuchado | Para desayuno, distinto al lomo fresco | 30 g;J17\nLomo fresco de cerdo | 195 g | 195 g;L14\nMacarrones | 350 g | 350 g;L14\nMejillones | 140 g | 140 g;S12 S19\nMerluza | 205 g | 205 g;D13\nMozzarella | 130 g | 130 g;V18\nMuslo de pavo | 225 g | 225 g;S19\nPan integral | 1180 g | 1180 g;S12 D13 L14 M15 X16 J17 V18 S19\nPasas | 20 g | 20 g;S19\nPatata | 770 g | 770 g;L14 X16 J17\nPechuga de pavo fresca | 200 g | 200 g;X16\nPepino | 60 g | 60 g;D13\nPimiento | 400 g | 400 g;D13 M15 S19\nPiñones | 20 g | 20 g;S19\nPuerro | 60 g | 60 g;X16\nQueso de Burgos | 690 g | 690 g;S12 D13 L14 M15 X16 J17 V18 S19\nRábanos | 25 g | 25 g;M15\nRape | 150 g | 150 g;D13\nSalmón ahumado | 240 g estimados, separado del salmón fresco | 240 g;M15\nSalmón fresco | 585 g | 585 g;X16 J17\nSepia | 140 g | 140 g;D13\nTomate fresco | 1540 g | 1540 g;S12 D13 L14 M15 X16 J17 V18 S19\nTortillas de trigo | 150 g | 150 g;M15\nYogur natural | Envases de 125 g | 1125 g;S12 D13 L14 M15 X16 J17 V18 S19\nZanahoria | 330 g | 330 g;S12 L14 X16\nQuinoa | Para tabulé | 1 vaso;X16\nCaldo de verduras | Para tabulé y bacalao a la marinera | 2 vasos + 2–3 cucharadas;X16\nPimiento rojo | Para tabulé, además del pimiento con gramos | 1 unidad;X16\nPimiento verde | Para tabulé, además del pimiento con gramos | 1 unidad;X16\nZanahoria para tabulé | Para tabulé, además de la zanahoria con gramos | 1 unidad;X16\nCebolleta | Para tabulé | 1 unidad;X16\nPasas para tabulé | Para tabulé, además de 20 g de pasas del sábado | 1 puñadito;X16\nMenta fresca o salsa de menta | Para tabulé | unas hojas o 1 cucharadita;X16\nVinagre blanco | Solo si falta en casa, para tabulé | 1–2 cucharadas;X16\nOrégano | Solo si falta en casa, para los calabacines de ambos sábados | al gusto;S12 S19\n",
+    "csv": "Aceitunas negras | 45 g | 45 g;J17\nAceitunas verdes | 15 g | 15 g;M15\nAjo | 20 g | 20 g;S12 S19\nAlmejas | 140 g | 140 g;S12 S19\nApio | 120 g | 120 g;D13 X16\nArroz | 330 g | 330 g;D13\nAtún en conserva | Incluye 260 g estimados del sábado 12 | 450 g;S12 D13 L14 M15 J17\nBacalao | 340 g | 340 g;S12 S19\nCalabacín | 750 g | 750 g;S12 S19\nCalabaza | 530 g | 530 g;S12 X16\nCebolla | 670 g | 670 g;S12 L14 M15 X16 J17 S19\nCereales Corn Flakes | 120 g | 120 g;S12 L14 V18 S19\nCereales Special K | 90 g | 90 g;S12 D13 S19\nCopos de avena | 210 g | 210 g;S12 D13 L14 S19\nFabada preparada | 800 g, dos raciones orientativas | 800 g;V18\nFiambre de pavo | Para sándwiches, distinto de pechuga fresca | 245 g;S12 L14 M15 X16 J17 V18 S19\nFruta de temporada | Fruta variada, total conjunto. Incluye 125 g de ciruelas para la receta del sábado 19. Pasas aparte | 3265 g;S12 D13 L14 M15 X16 J17 V18 S19\nGuisantes | 430 g | 430 g;L14 M15\nHuevo | 560 g | 560 g;D13 X16 J17\nJamón serrano | 330 g | 330 g;D13 L14 M15 X16 V18\nJamón York | 200 g | 200 g;S12 L14 M15 X16 V18 S19\nLechuga | 350 g | 350 g;S12 D13 L14 M15 X16 J17 V18 S19\nLomo embuchado | Para desayuno, distinto al lomo fresco | 30 g;J17\nLomo fresco de cerdo | 195 g | 195 g;L14\nMacarrones | 350 g | 350 g;L14\nMejillones | 140 g | 140 g;S12 S19\nMerluza | 205 g | 205 g;D13\nMozzarella | 130 g | 130 g;V18\nMuslo de pavo | 225 g | 225 g;S19\nPan integral | 1180 g | 1180 g;S12 D13 L14 M15 X16 J17 V18 S19\nPasas | 20 g | 20 g;S19\nPatata | 770 g | 770 g;L14 X16 J17\nPechuga de pavo fresca | 200 g | 200 g;X16\nPepino | 60 g | 60 g;D13\nPimiento | 400 g | 400 g;D13 M15 S19\nPiñones | 20 g | 20 g;S19\nPuerro | 60 g | 60 g;X16\nQueso de Burgos | 690 g | 690 g;S12 D13 L14 M15 X16 J17 V18 S19\nRábanos | 25 g | 25 g;M15\nRape | 150 g | 150 g;D13\nSalmón ahumado | 240 g estimados, separado del salmón fresco | 240 g;M15\nSalmón fresco | 585 g | 585 g;X16 J17\nSepia | 140 g | 140 g;D13\nTomate fresco | 1540 g | 1540 g;S12 D13 L14 M15 X16 J17 V18 S19\nTortillas de trigo | 150 g | 150 g;M15\nYogur natural | Envases de 125 g | 1125 g;S12 D13 L14 M15 X16 J17 V18 S19\nZanahoria | 330 g | 330 g;S12 L14 X16\nQuinoa | Para tabulé | 1 vaso;X16\nCaldo de verduras | Para tabulé y bacalao a la marinera | 2 vasos + 2–3 cucharadas;X16\nPimiento rojo | Para tabulé, además del pimiento con gramos | 1 unidad;X16\nPimiento verde | Para tabulé, además del pimiento con gramos | 1 unidad;X16\nZanahoria para tabulé | Para tabulé, además de la zanahoria con gramos | 1 unidad;X16\nCebolleta | Para tabulé | 1 unidad;X16\nPasas para tabulé | Para tabulé, además de 20 g de pasas del sábado | 1 puñadito;X16\nMenta fresca o salsa de menta | Para tabulé | unas hojas o 1 cucharadita;X16\nVinagre blanco | Solo si falta en casa, para tabulé | 1–2 cucharadas;X16\nOrégano | Solo si falta en casa, para los calabacines de ambos sábados | al gusto;S12 S19\n",
     "uses": {
       "Aceitunas negras": [
-        "J17 · Cena · 20 g · histórico",
-        "J17 · Cena · 25 g · histórico"
+        "J17 · Cena · 20 g",
+        "J17 · Cena · 25 g"
       ],
       "Aceitunas verdes": [
-        "M15 · Cena · 15 g · histórico"
+        "M15 · Cena · 15 g"
       ],
       "Ajo": [
-        "S12 · Cena · 5 g · histórico",
-        "S12 · Cena · 5 g · histórico",
-        "S19 · Cena · 5 g · histórico",
-        "S19 · Cena · 5 g · histórico"
+        "S12 · Cena · 5 g",
+        "S12 · Cena · 5 g",
+        "S19 · Cena · 5 g",
+        "S19 · Cena · 5 g"
       ],
       "Almejas": [
-        "S12 · Cena · 30 g · histórico",
-        "S12 · Cena · 40 g · histórico",
-        "S19 · Cena · 30 g · histórico",
-        "S19 · Cena · 40 g · histórico"
+        "S12 · Cena · 30 g",
+        "S12 · Cena · 40 g",
+        "S19 · Cena · 30 g",
+        "S19 · Cena · 40 g"
       ],
       "Apio": [
-        "D13 · Cena · 30 g · histórico",
-        "D13 · Cena · 30 g · histórico",
-        "X16 · Cena · 30 g · histórico",
-        "X16 · Cena · 30 g · histórico"
+        "D13 · Cena · 30 g",
+        "D13 · Cena · 30 g",
+        "X16 · Cena · 30 g",
+        "X16 · Cena · 30 g"
       ],
       "Arroz": [
-        "D13 · Comida · 180 g · histórico",
-        "D13 · Plato sustituido · 150 g · estimación"
+        "D13 · Comida · 180 g",
+        "D13 · Comida · 150 g (orientativo)"
       ],
       "Atún en conserva": [
-        "D13 · Merienda · 20 g · histórico",
-        "L14 · Comida · 55 g · histórico",
-        "L14 · Comida · 65 g · histórico",
-        "M15 · Media mañana · 25 g · histórico",
-        "J17 · Media mañana · 25 g · histórico",
-        "S12 · Plato sustituido · 260 g · estimación"
+        "D13 · Merienda · 20 g",
+        "L14 · Comida · 55 g",
+        "L14 · Comida · 65 g",
+        "M15 · Media mañana · 25 g",
+        "J17 · Media mañana · 25 g",
+        "S12 · Comida · 260 g (orientativo)"
       ],
       "Bacalao": [
-        "S12 · Cena · 75 g · histórico",
-        "S12 · Cena · 95 g · histórico",
-        "S19 · Cena · 75 g · histórico",
-        "S19 · Cena · 95 g · histórico"
+        "S12 · Cena · 75 g",
+        "S12 · Cena · 95 g",
+        "S19 · Cena · 75 g",
+        "S19 · Cena · 95 g"
       ],
       "Calabacín": [
-        "S12 · Cena · 140 g · histórico",
-        "S12 · Cena · 235 g · histórico",
-        "S19 · Cena · 140 g · histórico",
-        "S19 · Cena · 235 g · histórico"
+        "S12 · Cena · 140 g",
+        "S12 · Cena · 235 g",
+        "S19 · Cena · 140 g",
+        "S19 · Cena · 235 g"
       ],
       "Calabaza": [
-        "X16 · Cena · 40 g · histórico",
-        "X16 · Cena · 40 g · histórico",
-        "S12 · Plato sustituido · 450 g · estimación"
+        "X16 · Cena · 40 g",
+        "X16 · Cena · 40 g",
+        "S12 · Comida · 450 g (orientativo)"
       ],
       "Cebolla": [
-        "S12 · Cena · 15 g · histórico",
-        "S12 · Cena · 20 g · histórico",
-        "L14 · Cena · 35 g · histórico",
-        "L14 · Cena · 35 g · histórico",
-        "M15 · Comida · 25 g · histórico",
-        "X16 · Cena · 30 g · histórico",
-        "X16 · Cena · 30 g · histórico",
-        "J17 · Cena · 50 g · histórico",
-        "J17 · Cena · 60 g · histórico",
-        "S19 · Comida · 55 g · histórico",
-        "S19 · Comida · 30 g · histórico",
-        "S19 · Comida · 80 g · histórico",
-        "S19 · Comida · 35 g · histórico",
-        "S19 · Cena · 15 g · histórico",
-        "S19 · Cena · 20 g · histórico",
-        "S12 · Plato sustituido · 60 g · estimación",
-        "M15 · Plato sustituido · 35 g · estimación",
-        "M15 · Plato sustituido · 40 g · estimación"
+        "S12 · Cena · 15 g",
+        "S12 · Cena · 20 g",
+        "L14 · Cena · 35 g",
+        "L14 · Cena · 35 g",
+        "M15 · Comida · 25 g",
+        "X16 · Cena · 30 g",
+        "X16 · Cena · 30 g",
+        "J17 · Cena · 50 g",
+        "J17 · Cena · 60 g",
+        "S19 · Comida · 55 g",
+        "S19 · Comida · 30 g",
+        "S19 · Comida · 80 g",
+        "S19 · Comida · 35 g",
+        "S19 · Cena · 15 g",
+        "S19 · Cena · 20 g",
+        "S12 · Comida · 60 g (orientativo)",
+        "M15 · Comida · 35 g (orientativo)",
+        "M15 · Cena · 40 g (orientativo)"
       ],
       "Cereales Corn Flakes": [
-        "S12 · Desayuno · 30 g · histórico",
-        "L14 · Desayuno · 30 g · histórico",
-        "V18 · Desayuno · 30 g · histórico",
-        "S19 · Desayuno · 30 g · histórico"
+        "S12 · Desayuno · 30 g",
+        "L14 · Desayuno · 30 g",
+        "V18 · Desayuno · 30 g",
+        "S19 · Desayuno · 30 g"
       ],
       "Cereales Special K": [
-        "S12 · Media mañana · 30 g · histórico",
-        "D13 · Media mañana · 30 g · histórico",
-        "S19 · Media mañana · 30 g · histórico"
-      ],
-      "Ciruelas": [
-        "S19 · Comida · 55 g · histórico",
-        "S19 · Comida · 70 g · histórico"
+        "S12 · Media mañana · 30 g",
+        "D13 · Media mañana · 30 g",
+        "S19 · Media mañana · 30 g"
       ],
       "Copos de avena": [
-        "S12 · Desayuno · 30 g · histórico",
-        "S12 · Media mañana · 40 g · histórico",
-        "D13 · Media mañana · 40 g · histórico",
-        "L14 · Desayuno · 30 g · histórico",
-        "S19 · Desayuno · 30 g · histórico",
-        "S19 · Media mañana · 40 g · histórico"
+        "S12 · Desayuno · 30 g",
+        "S12 · Media mañana · 40 g",
+        "D13 · Media mañana · 40 g",
+        "L14 · Desayuno · 30 g",
+        "S19 · Desayuno · 30 g",
+        "S19 · Media mañana · 40 g"
       ],
       "Fabada preparada": [
-        "V18 · Plato sustituido · 800 g · estimación"
+        "V18 · Comida · 800 g (orientativo)"
       ],
       "Fiambre de pavo": [
-        "S12 · Merienda · 35 g · histórico",
-        "L14 · Merienda · 35 g · histórico",
-        "M15 · Merienda · 35 g · histórico",
-        "X16 · Merienda · 35 g · histórico",
-        "J17 · Merienda · 35 g · histórico",
-        "V18 · Merienda · 35 g · histórico",
-        "S19 · Merienda · 35 g · histórico"
+        "S12 · Merienda · 35 g",
+        "L14 · Merienda · 35 g",
+        "M15 · Merienda · 35 g",
+        "X16 · Merienda · 35 g",
+        "J17 · Merienda · 35 g",
+        "V18 · Merienda · 35 g",
+        "S19 · Merienda · 35 g"
       ],
       "Fruta de temporada": [
-        "S12 · Desayuno · 100 g · histórico",
-        "S12 · Media mañana · 80 g · histórico",
-        "S12 · Media mañana · 200 g · histórico",
-        "S12 · Comida · 100 g · histórico",
-        "D13 · Desayuno · 100 g · histórico",
-        "D13 · Media mañana · 80 g · histórico",
-        "D13 · Media mañana · 100 g · histórico",
-        "D13 · Comida · 100 g · histórico",
-        "L14 · Media mañana · 80 g · histórico",
-        "L14 · Media mañana · 200 g · histórico",
-        "L14 · Comida · 100 g · histórico",
-        "M15 · Desayuno · 100 g · histórico",
-        "M15 · Media mañana · 80 g · histórico",
-        "M15 · Media mañana · 100 g · histórico",
-        "M15 · Comida · 100 g · histórico",
-        "X16 · Media mañana · 80 g · histórico",
-        "X16 · Media mañana · 100 g · histórico",
-        "X16 · Comida · 100 g · histórico",
-        "J17 · Desayuno · 100 g · histórico",
-        "J17 · Media mañana · 80 g · histórico",
-        "J17 · Media mañana · 100 g · histórico",
-        "J17 · Comida · 100 g · histórico",
-        "V18 · Media mañana · 80 g · histórico",
-        "V18 · Media mañana · 100 g · histórico",
-        "V18 · Comida · 100 g · histórico",
-        "V18 · Cena · 100 g · histórico",
-        "S19 · Desayuno · 100 g · histórico",
-        "S19 · Media mañana · 80 g · histórico",
-        "S19 · Media mañana · 200 g · histórico",
-        "S19 · Comida · 100 g · histórico"
+        "S12 · Fruta variada (todas las tomas) · 480 g",
+        "D13 · Fruta variada (todas las tomas) · 380 g",
+        "L14 · Fruta variada (todas las tomas) · 380 g",
+        "M15 · Fruta variada (todas las tomas) · 380 g",
+        "X16 · Fruta variada (todas las tomas) · 280 g",
+        "J17 · Fruta variada (todas las tomas) · 380 g",
+        "V18 · Fruta variada (todas las tomas) · 380 g",
+        "S19 · Fruta variada (todas las tomas) · 605 g (incluye 125 g de ciruelas para la comida)"
       ],
       "Guisantes": [
-        "L14 · Cena · 55 g · histórico",
-        "L14 · Cena · 55 g · histórico",
-        "M15 · Comida · 135 g · histórico",
-        "M15 · Plato sustituido · 185 g · estimación"
+        "L14 · Cena · 55 g",
+        "L14 · Cena · 55 g",
+        "M15 · Comida · 135 g",
+        "M15 · Comida · 185 g (orientativo)"
       ],
       "Huevo": [
-        "D13 · Comida · 100 g · histórico",
-        "X16 · Cena · 80 g · histórico",
-        "J17 · Cena · 125 g · histórico",
-        "J17 · Cena · 175 g · histórico",
-        "D13 · Plato sustituido · 80 g · estimación"
+        "D13 · Comida · 100 g",
+        "X16 · Cena · 80 g",
+        "J17 · Cena · 125 g",
+        "J17 · Cena · 175 g",
+        "D13 · Comida · 80 g (orientativo)"
       ],
       "Jamón serrano": [
-        "D13 · Media mañana · 30 g · histórico",
-        "L14 · Media mañana · 30 g · histórico",
-        "M15 · Comida · 35 g · histórico",
-        "X16 · Media mañana · 30 g · histórico",
-        "V18 · Media mañana · 30 g · histórico",
-        "V18 · Cena · 60 g · histórico",
-        "V18 · Cena · 70 g · histórico",
-        "M15 · Plato sustituido · 45 g · estimación"
+        "D13 · Media mañana · 30 g",
+        "L14 · Media mañana · 30 g",
+        "M15 · Comida · 35 g",
+        "X16 · Media mañana · 30 g",
+        "V18 · Media mañana · 30 g",
+        "V18 · Cena · 60 g",
+        "V18 · Cena · 70 g",
+        "M15 · Comida · 45 g (orientativo)"
       ],
       "Jamón York": [
-        "S12 · Media mañana · 35 g · histórico",
-        "L14 · Media mañana · 35 g · histórico",
-        "M15 · Desayuno · 35 g · histórico",
-        "X16 · Media mañana · 30 g · histórico",
-        "V18 · Media mañana · 30 g · histórico",
-        "S19 · Media mañana · 35 g · histórico"
+        "S12 · Media mañana · 35 g",
+        "L14 · Media mañana · 35 g",
+        "M15 · Desayuno · 35 g",
+        "X16 · Media mañana · 30 g",
+        "V18 · Media mañana · 30 g",
+        "S19 · Media mañana · 35 g"
       ],
       "Lechuga": [
-        "S12 · Merienda · 25 g · histórico",
-        "D13 · Cena · 40 g · histórico",
-        "D13 · Cena · 40 g · histórico",
-        "L14 · Merienda · 25 g · histórico",
-        "M15 · Merienda · 25 g · histórico",
-        "M15 · Cena · 35 g · histórico",
-        "X16 · Merienda · 25 g · histórico",
-        "J17 · Merienda · 25 g · histórico",
-        "V18 · Merienda · 25 g · histórico",
-        "S19 · Merienda · 25 g · histórico",
-        "M15 · Plato sustituido · 60 g · estimación"
+        "S12 · Merienda · 25 g",
+        "D13 · Cena · 40 g",
+        "D13 · Cena · 40 g",
+        "L14 · Merienda · 25 g",
+        "M15 · Merienda · 25 g",
+        "M15 · Cena · 35 g",
+        "X16 · Merienda · 25 g",
+        "J17 · Merienda · 25 g",
+        "V18 · Merienda · 25 g",
+        "S19 · Merienda · 25 g",
+        "M15 · Cena · 60 g (orientativo)"
       ],
       "Lomo embuchado": [
-        "J17 · Desayuno · 30 g · histórico"
+        "J17 · Desayuno · 30 g"
       ],
       "Lomo fresco de cerdo": [
-        "L14 · Cena · 195 g · histórico"
+        "L14 · Cena · 195 g"
       ],
       "Macarrones": [
-        "L14 · Comida · 160 g · histórico",
-        "L14 · Comida · 190 g · histórico"
+        "L14 · Comida · 160 g",
+        "L14 · Comida · 190 g"
       ],
       "Mejillones": [
-        "S12 · Cena · 30 g · histórico",
-        "S12 · Cena · 40 g · histórico",
-        "S19 · Cena · 30 g · histórico",
-        "S19 · Cena · 40 g · histórico"
+        "S12 · Cena · 30 g",
+        "S12 · Cena · 40 g",
+        "S19 · Cena · 30 g",
+        "S19 · Cena · 40 g"
       ],
       "Merluza": [
-        "D13 · Cena · 80 g · histórico",
-        "D13 · Cena · 125 g · histórico"
+        "D13 · Cena · 80 g",
+        "D13 · Cena · 125 g"
       ],
       "Mozzarella": [
-        "V18 · Cena · 60 g · histórico",
-        "V18 · Cena · 70 g · histórico"
+        "V18 · Cena · 60 g",
+        "V18 · Cena · 70 g"
       ],
       "Muslo de pavo": [
-        "S19 · Comida · 100 g · histórico",
-        "S19 · Comida · 125 g · histórico"
+        "S19 · Comida · 100 g",
+        "S19 · Comida · 125 g"
       ],
       "Pan integral": [
-        "S12 · Media mañana · 45 g · histórico",
-        "S12 · Merienda · 70 g · histórico",
-        "D13 · Desayuno · 25 g · histórico",
-        "D13 · Media mañana · 40 g · histórico",
-        "D13 · Merienda · 40 g · histórico",
-        "L14 · Media mañana · 40 g · histórico",
-        "L14 · Media mañana · 45 g · histórico",
-        "L14 · Merienda · 70 g · histórico",
-        "M15 · Desayuno · 45 g · histórico",
-        "M15 · Media mañana · 40 g · histórico",
-        "M15 · Media mañana · 45 g · histórico",
-        "M15 · Merienda · 70 g · histórico",
-        "X16 · Desayuno · 25 g · histórico",
-        "X16 · Media mañana · 40 g · histórico",
-        "X16 · Media mañana · 30 g · histórico",
-        "X16 · Merienda · 70 g · histórico",
-        "J17 · Desayuno · 30 g · histórico",
-        "J17 · Media mañana · 40 g · histórico",
-        "J17 · Media mañana · 45 g · histórico",
-        "J17 · Merienda · 70 g · histórico",
-        "V18 · Media mañana · 40 g · histórico",
-        "V18 · Media mañana · 30 g · histórico",
-        "V18 · Merienda · 70 g · histórico",
-        "S19 · Media mañana · 45 g · histórico",
-        "S19 · Merienda · 70 g · histórico"
+        "S12 · Media mañana · 45 g",
+        "S12 · Merienda · 70 g",
+        "D13 · Desayuno · 25 g",
+        "D13 · Media mañana · 40 g",
+        "D13 · Merienda · 40 g",
+        "L14 · Media mañana · 40 g",
+        "L14 · Media mañana · 45 g",
+        "L14 · Merienda · 70 g",
+        "M15 · Desayuno · 45 g",
+        "M15 · Media mañana · 40 g",
+        "M15 · Media mañana · 45 g",
+        "M15 · Merienda · 70 g",
+        "X16 · Desayuno · 25 g",
+        "X16 · Media mañana · 40 g",
+        "X16 · Media mañana · 30 g",
+        "X16 · Merienda · 70 g",
+        "J17 · Desayuno · 30 g",
+        "J17 · Media mañana · 40 g",
+        "J17 · Media mañana · 45 g",
+        "J17 · Merienda · 70 g",
+        "V18 · Media mañana · 40 g",
+        "V18 · Media mañana · 30 g",
+        "V18 · Merienda · 70 g",
+        "S19 · Media mañana · 45 g",
+        "S19 · Merienda · 70 g"
       ],
       "Pasas": [
-        "S19 · Comida · 10 g · histórico",
-        "S19 · Comida · 10 g · histórico"
+        "S19 · Comida · 10 g",
+        "S19 · Comida · 10 g"
       ],
       "Patata": [
-        "L14 · Cena · 110 g · histórico",
-        "L14 · Cena · 110 g · histórico",
-        "X16 · Cena · 60 g · histórico",
-        "X16 · Cena · 60 g · histórico",
-        "J17 · Comida · 190 g · histórico",
-        "J17 · Comida · 240 g · histórico"
+        "L14 · Cena · 110 g",
+        "L14 · Cena · 110 g",
+        "X16 · Cena · 60 g",
+        "X16 · Cena · 60 g",
+        "J17 · Comida · 190 g",
+        "J17 · Comida · 240 g"
       ],
       "Pechuga de pavo fresca": [
-        "X16 · Cena · 200 g · histórico"
+        "X16 · Cena · 200 g"
       ],
       "Pepino": [
-        "D13 · Cena · 30 g · histórico",
-        "D13 · Cena · 30 g · histórico"
+        "D13 · Cena · 30 g",
+        "D13 · Cena · 30 g"
       ],
       "Pimiento": [
-        "D13 · Cena · 30 g · histórico",
-        "D13 · Cena · 30 g · histórico",
-        "M15 · Cena · 35 g · histórico",
-        "S19 · Comida · 90 g · histórico",
-        "S19 · Comida · 135 g · histórico",
-        "M15 · Plato sustituido · 80 g · estimación"
+        "D13 · Cena · 30 g",
+        "D13 · Cena · 30 g",
+        "M15 · Cena · 35 g",
+        "S19 · Comida · 90 g",
+        "S19 · Comida · 135 g",
+        "M15 · Cena · 80 g (orientativo)"
       ],
       "Piñones": [
-        "S19 · Comida · 10 g · histórico",
-        "S19 · Comida · 10 g · histórico"
+        "S19 · Comida · 10 g",
+        "S19 · Comida · 10 g"
       ],
       "Puerro": [
-        "X16 · Cena · 30 g · histórico",
-        "X16 · Cena · 30 g · histórico"
+        "X16 · Cena · 30 g",
+        "X16 · Cena · 30 g"
       ],
       "Queso de Burgos": [
-        "S12 · Merienda · 60 g · histórico",
-        "D13 · Merienda · 60 g · histórico",
-        "L14 · Merienda · 60 g · histórico",
-        "M15 · Media mañana · 40 g · histórico",
-        "M15 · Merienda · 60 g · histórico",
-        "X16 · Merienda · 60 g · histórico",
-        "J17 · Media mañana · 40 g · histórico",
-        "J17 · Merienda · 60 g · histórico",
-        "J17 · Cena · 60 g · histórico",
-        "J17 · Cena · 70 g · histórico",
-        "V18 · Merienda · 60 g · histórico",
-        "S19 · Merienda · 60 g · histórico"
+        "S12 · Merienda · 60 g",
+        "D13 · Merienda · 60 g",
+        "L14 · Merienda · 60 g",
+        "M15 · Media mañana · 40 g",
+        "M15 · Merienda · 60 g",
+        "X16 · Merienda · 60 g",
+        "J17 · Media mañana · 40 g",
+        "J17 · Merienda · 60 g",
+        "J17 · Cena · 60 g",
+        "J17 · Cena · 70 g",
+        "V18 · Merienda · 60 g",
+        "S19 · Merienda · 60 g"
       ],
       "Rábanos": [
-        "M15 · Cena · 25 g · histórico"
+        "M15 · Cena · 25 g"
       ],
       "Rape": [
-        "D13 · Cena · 60 g · histórico",
-        "D13 · Cena · 90 g · histórico"
+        "D13 · Cena · 60 g",
+        "D13 · Cena · 90 g"
       ],
       "Salmón ahumado": [
-        "M15 · Plato sustituido · 240 g · estimación"
+        "M15 · Cena · 240 g (orientativo)"
       ],
       "Salmón fresco": [
-        "X16 · Comida · 195 g · histórico",
-        "J17 · Comida · 195 g · histórico",
-        "J17 · Comida · 195 g · histórico"
+        "X16 · Comida · 195 g",
+        "J17 · Comida · 195 g",
+        "J17 · Comida · 195 g"
       ],
       "Sepia": [
-        "D13 · Cena · 55 g · histórico",
-        "D13 · Cena · 85 g · histórico"
+        "D13 · Cena · 55 g",
+        "D13 · Cena · 85 g"
       ],
       "Tomate fresco": [
-        "S12 · Cena · 45 g · histórico",
-        "S12 · Cena · 55 g · histórico",
-        "D13 · Desayuno · 5 g · histórico",
-        "D13 · Comida · 70 g · histórico",
-        "D13 · Cena · 65 g · histórico",
-        "D13 · Cena · 65 g · histórico",
-        "L14 · Media mañana · 5 g · histórico",
-        "L14 · Comida · 80 g · histórico",
-        "L14 · Comida · 95 g · histórico",
-        "M15 · Media mañana · 5 g · histórico",
-        "M15 · Cena · 85 g · histórico",
-        "X16 · Desayuno · 5 g · histórico",
-        "X16 · Media mañana · 5 g · histórico",
-        "J17 · Media mañana · 5 g · histórico",
-        "J17 · Cena · 120 g · histórico",
-        "J17 · Cena · 145 g · histórico",
-        "V18 · Media mañana · 5 g · histórico",
-        "V18 · Cena · 175 g · histórico",
-        "V18 · Cena · 205 g · histórico",
-        "S19 · Comida · 55 g · histórico",
-        "S19 · Comida · 80 g · histórico",
-        "S19 · Cena · 45 g · histórico",
-        "S19 · Cena · 55 g · histórico",
-        "D13 · Plato sustituido · 65 g · estimación"
+        "S12 · Cena · 45 g",
+        "S12 · Cena · 55 g",
+        "D13 · Desayuno · 5 g",
+        "D13 · Comida · 70 g",
+        "D13 · Cena · 65 g",
+        "D13 · Cena · 65 g",
+        "L14 · Media mañana · 5 g",
+        "L14 · Comida · 80 g",
+        "L14 · Comida · 95 g",
+        "M15 · Media mañana · 5 g",
+        "M15 · Cena · 85 g",
+        "X16 · Desayuno · 5 g",
+        "X16 · Media mañana · 5 g",
+        "J17 · Media mañana · 5 g",
+        "J17 · Cena · 120 g",
+        "J17 · Cena · 145 g",
+        "V18 · Media mañana · 5 g",
+        "V18 · Cena · 175 g",
+        "V18 · Cena · 205 g",
+        "S19 · Comida · 55 g",
+        "S19 · Comida · 80 g",
+        "S19 · Cena · 45 g",
+        "S19 · Cena · 55 g",
+        "D13 · Comida · 65 g (orientativo)"
       ],
       "Tortillas de trigo": [
-        "M15 · Plato sustituido · 150 g · estimación"
+        "M15 · Cena · 150 g (orientativo)"
       ],
       "Yogur natural": [
-        "S12 · Cena · 125 g · histórico",
-        "D13 · Cena · 125 g · histórico",
-        "L14 · Cena · 125 g · histórico",
-        "L14 · Cena · 125 g · histórico",
-        "M15 · Cena · 125 g · histórico",
-        "X16 · Cena · 125 g · histórico",
-        "J17 · Cena · 125 g · histórico",
-        "V18 · Cena · 125 g · histórico",
-        "S19 · Cena · 125 g · histórico"
+        "S12 · Cena · 125 g",
+        "D13 · Cena · 125 g",
+        "L14 · Cena · 125 g",
+        "L14 · Cena · 125 g",
+        "M15 · Cena · 125 g",
+        "X16 · Cena · 125 g",
+        "J17 · Cena · 125 g",
+        "V18 · Cena · 125 g",
+        "S19 · Cena · 125 g"
       ],
       "Zanahoria": [
-        "L14 · Cena · 45 g · histórico",
-        "L14 · Cena · 45 g · histórico",
-        "X16 · Cena · 60 g · histórico",
-        "X16 · Cena · 60 g · histórico",
-        "S12 · Plato sustituido · 120 g · estimación"
+        "L14 · Cena · 45 g",
+        "L14 · Cena · 45 g",
+        "X16 · Cena · 60 g",
+        "X16 · Cena · 60 g",
+        "S12 · Comida · 120 g (orientativo)"
       ],
       "Quinoa": [
         "X16 · Para tabulé · 1 vaso"
@@ -451,12 +425,13 @@
       "Martes 15 cena: tacos de salmón ahumado para ambos, estimados 240 g salmón, 150 g tortillas, 80 g pimiento, 60 g lechuga y 40 g cebolla; además ensalada y yogur de Fran.",
       "Viernes 18: fabada preparada 800 g, sin duplicar compra de alubias y compango.",
       "Miércoles 16: tabulé por medidas domésticas de receta archivada, sin convertir a gramos.",
-      "Excluir café, cualquier leche, aceite/AOVE y sal. Ciruelas 125 g y pasas 20 g de receta son productos específicos, no suplemento de fruta.",
+      "Excluir café, cualquier leche, aceite/AOVE y sal. La fruta de temporada agrupa todos los complementos y 125 g de ciruelas de la comida del sábado 19; las pasas 20 g de receta y las pasas del tabulé permanecen aparte.",
       "No se descuentan existencias domésticas ni se tocan las marcas de compras anteriores.",
-      "Gramajes orientativos de compra no modifican raciones del menú."
+      "Gramajes orientativos de compra no modifican raciones del menú.",
+      "Corrección visual: eliminadas las etiquetas «histórico» y «Plato sustituido» de los usos de compra; fruta de temporada consolidada en una sola entrada de 3.265 g."
     ],
-    "referencia_compra": "COMPRA_20261212_20261219_SEMANA00_20261211_205650.md",
-    "nota_usos": "Cada referencia identifica fecha y toma."
+    "referencia_compra": "COMPRA_20261212_20261219_CORREGIDA_20261211_210050.md",
+    "nota_usos": "Los usos muestran días y tomas (comida, cena, desayuno, media mañana o merienda), sin etiquetas internas de procedencia. La fruta se presenta conjuntamente."
   },
   "recipes": {
     "ensalada_patatas_atun": {
