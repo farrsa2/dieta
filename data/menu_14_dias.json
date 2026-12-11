@@ -1,239 +1,66 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-28T05:53:28.400Z",
+  "generated_at": "2026-12-11T19:43:03.847Z",
   "timezone": "Europe/Madrid",
   "window": {
-    "inicio": "2026-11-19",
-    "fin": "2026-12-02"
+    "inicio": "2026-12-12",
+    "fin": "2026-12-19"
   },
   "weeks": [
     {
-      "id": "20261119_ALMU_FRAN_CICLO01",
-      "inicio": "2026-11-19",
-      "fin": "2026-11-25",
-      "document": "periodo_20261119_ciclo1"
+      "id": "20261212_SEMANA00_REPETIDA_CICLO1",
+      "inicio": "2026-12-12",
+      "fin": "2026-12-18",
+      "document": "semana00_repetida_ciclo1"
     },
     {
-      "id": "20261126_ALMU_FRAN_CICLO02",
-      "inicio": "2026-11-26",
-      "fin": "2026-12-02",
-      "document": "periodo_20261119_ciclo2"
+      "id": "20261219_SEMANA00_REPETIDA_SABADO2",
+      "inicio": "2026-12-19",
+      "fin": "2026-12-19",
+      "document": "semana00_repetida_sabado2"
     }
   ],
   "documents": {
-    "periodo_20261119_ciclo1": {
-      "main_markdown": "# CUADRO 01 · MENÚ APROBADO · 2026-11-19 a 2026-11-25\n\n**Platos aprobados por Almu y Fran.** Cantidades históricas como base; las no documentadas figuran como pendientes. TOTAL solo incluye preparación conjunta, no complementos individuales.\n\n| Día | Comida Almu | Comida Fran | Comida TOTAL | Cena Almu | Cena Fran | Cena TOTAL |\n|---|---|---|---|---|---|---|\n| **Jueves 19** | Cuscús con pollo al curry 250 g | Cuscús con pollo al curry 350 g | Cuscús con pollo al curry: Almu 250 g + Fran 350 g · 600 g de plato preparado en total | Crema calabaza y zanahoria 200 g (calabaza 130 g, zanahoria 65 g) + hamburguesa de ternera 180 g | Crema 200 g (calabaza 130 g, zanahoria 65 g) + hamburguesa de ternera 80 g, sin pan ni cheddar | Calabaza 260 g · zanahoria 130 g · hamburguesas de ternera 260 g |\n| **Viernes 20** | Patatas al horno 200 g (patata 190 g) + salmón a la plancha 150 g | Patatas al horno 200 g (patata 190 g) + salmón 200 g | Patata 380 g · salmón ≈ 340 g netos según desglose previo; raciones 150+200 g | Cogollos 200 g (160 g cogollos, 40 g anchoas) + tortilla 120 g (huevo 115 g) · yogur 125 g† | Cogollos 200 g (160 g cogollos, 40 g anchoas) + tortilla 130 g (huevo 125 g) · pan integral 30 g, fruta 100 g y yogur 125 g† | Cogollos 320 g · anchoas 80 g · huevo 240 g |\n| **Sábado 21** | Tortellini con champiñones 250 g (tortellini 125 g, champiñón 50 g, York 30 g, cebolla 25 g, queso 20 g) | Tortellini con champiñones 350 g (tortellini 175 g, champiñón 70 g, York 45 g, cebolla 35 g, queso 25 g) · fruta 200 g† | Tortellini 300 g · champiñones 120 g · jamón York 75 g · cebolla 60 g · queso rallado 45 g | Ensalada mixta I 250 g (tomate 110 g, pimiento 45 g, lechuga 45 g, rábanos 35 g, aceitunas 15 g) + sepia 200 g | Ensalada mixta I 250 g + sepia 200 g · yogur 125 g† | Tomate 220 g · pimiento 90 g · lechuga 90 g · rábanos 70 g · aceitunas verdes 30 g · sepia 400 g |\n| **Domingo 22** | Arroz a la marinera 350 g | Arroz a la marinera 450 g | Arroz 260 g · almejas 155 g · gambas 155 g · sepia 155 g · cebolla 80 g · ajo sin cantidad | Crepes vegetarianos (ración individual sin desglose) | Crepes vegetarianos (ración individual sin desglose) · fruta 150 g† | Receta histórica completa: huevo 290 g · pimiento 110 g · calabacín 110 g · harina 30 g; reparto pendiente |\n| **Lunes 23** | Ensalada de patatas y atún 300 g (patata 185 g, atún 60 g, huevo 50 g) | Ensalada de patatas y atún 450 g (patata 275 g, atún 90 g, huevo 75 g) · fruta 150 g† | Patata 460 g · atún en conserva 150 g · huevo 125 g | Verduras a la jardinera 250 g (patata 110 g, guisantes 55 g, zanahoria 45 g, cebolla 35 g) + lomo 100 g · yogur 125 g† | Verduras a la jardinera 250 g (misma base) + lomo 145 g · yogur 125 g† | Patata 220 g · guisantes 110 g · zanahoria 90 g · cebolla 70 g · lomo 245 g |\n| **Martes 24** | Espaguetis a la carbonara 300 g† | Espaguetis a la carbonara (ración por comprobar) | Carbonara, ingredientes y ración de Fran pendientes | Crema de calabaza y zanahoria 250 g + pollo 150 g | Crema de calabaza y zanahoria 300 g + pollo 150 g | Calabaza 365 g · zanahoria 185 g · pechuga pollo 300 g |\n| **Miércoles 25** | Tabulé de quinoa 250 g† | Tabulé de quinoa 250 g† | 500 g de tabulé preparado; ingredientes de receta por medida, sin conversión inventada | Ensalada mar y montaña (ración a revisar) | Ensalada mar y montaña (ración a revisar) | Ingredientes y cantidades pendientes |\n",
-      "menu_markdown": "# CUADRO 02 · CINCO TOMAS · 2026-11-19 a 2026-11-25\n\n**Desayuno, media mañana y merienda:** se conservan los cuadros previos.  Comida y cena según menú aprobado; fin del menú el 02/12 después de la comida.\n\n| Toma | Jueves Almu | Jueves Fran | Viernes Almu | Viernes Fran | Sábado Almu | Sábado Fran | Domingo Almu | Domingo Fran | Lunes Almu | Lunes Fran | Martes Almu | Martes Fran | Miércoles Almu | Miércoles Fran |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Desayuno** | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 30 g + lomo curado 30 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; avena 50 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 40 g + tomate 5 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; avena 50 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 45 g + jamón York 35 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 25 g + tomate 5 g; ciruelas 30 g; café cortado opcional |\n| **Media mañana** | Pan integral 40 g + tomate 5 g + queso Burgos 40 g | Bocadillo: pan integral 70 g + jamón serrano 60 g; fruta 100 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 85 g + jamón York 35 g + tomate 35 g; fruta 100 g | Tostadas integrales 30 g + jamón York 30 g | Tortas de maíz 30 g + fruta 200 g | Tostadas integrales 30 g + jamón York 30 g | Tortas de maíz 30 g + fruta 200 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 85 g + jamón York 35 g + tomate 35 g; fruta 100 g | Pan integral 40 g + tomate 5 g + queso Burgos 40 g | Bocadillo: pan integral 70 g + jamón serrano 60 g; fruta 100 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 80 g + pechuga pollo 55 g + lechuga 15 g; fruta 100 g |\n| **Comida** | Cuscús con pollo al curry 250 g | Cuscús con pollo al curry 350 g | Patatas al horno 200 g (patata 190 g) + salmón a la plancha 150 g | Patatas al horno 200 g (patata 190 g) + salmón 200 g | Tortellini con champiñones 250 g (tortellini 125 g, champiñón 50 g, York 30 g, cebolla 25 g, queso 20 g) | Tortellini con champiñones 350 g (tortellini 175 g, champiñón 70 g, York 45 g, cebolla 35 g, queso 25 g) · fruta 200 g† | Arroz a la marinera 350 g | Arroz a la marinera 450 g | Ensalada de patatas y atún 300 g (patata 185 g, atún 60 g, huevo 50 g) | Ensalada de patatas y atún 450 g (patata 275 g, atún 90 g, huevo 75 g) · fruta 150 g† | Espaguetis a la carbonara 300 g† | Espaguetis a la carbonara (ración por comprobar) | Tabulé de quinoa 250 g† | Tabulé de quinoa 250 g† |\n| **Merienda** | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Queso Burgos 60 g + fruta 100 g | Fruta de temporada 150 g | Queso Burgos 60 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g |\n| **Cena** | Crema calabaza y zanahoria 200 g (calabaza 130 g, zanahoria 65 g) + hamburguesa de ternera 180 g | Crema 200 g (calabaza 130 g, zanahoria 65 g) + hamburguesa de ternera 80 g, sin pan ni cheddar | Cogollos 200 g (160 g cogollos, 40 g anchoas) + tortilla 120 g (huevo 115 g) · yogur 125 g† | Cogollos 200 g (160 g cogollos, 40 g anchoas) + tortilla 130 g (huevo 125 g) · pan integral 30 g, fruta 100 g y yogur 125 g† | Ensalada mixta I 250 g (tomate 110 g, pimiento 45 g, lechuga 45 g, rábanos 35 g, aceitunas 15 g) + sepia 200 g | Ensalada mixta I 250 g + sepia 200 g · yogur 125 g† | Crepes vegetarianos (ración individual sin desglose) | Crepes vegetarianos (ración individual sin desglose) · fruta 150 g† | Verduras a la jardinera 250 g (patata 110 g, guisantes 55 g, zanahoria 45 g, cebolla 35 g) + lomo 100 g · yogur 125 g† | Verduras a la jardinera 250 g (misma base) + lomo 145 g · yogur 125 g† | Crema de calabaza y zanahoria 250 g + pollo 150 g | Crema de calabaza y zanahoria 300 g + pollo 150 g | Ensalada mar y montaña (ración a revisar) | Ensalada mar y montaña (ración a revisar) |\n"
+    "semana00_repetida_ciclo1": {
+      "main_markdown": "# CUADRO 01 · SEMANA 00 REPETIDA · 2026-12-12 – 2026-12-18\n\n**Origen:** SEMANA 00 del 31/08 al 06/09/2026, copiada sin modificar platos ni cantidades. **Fechas de repetición:** 2026-12-12 a 2026-12-18. La segunda aparición del sábado repite íntegramente el sábado original.\n\n| Día | Comida Almu | Comida Fran | Comida total | Cena Almu | Cena Fran | Cena total |\n|---|---|---|---|---|---|---|\n| **Sábado 12** | Verduras asadas + muslos de pavo con frutos secos | Verduras asadas + muslos de pavo con frutos secos + fruta | **Verduras asadas + muslos de pavo con frutos secos** | Calabacines con orégano + bacalao marinera | Calabacines con orégano + bacalao marinera + yogur | **Calabacines con orégano + bacalao marinera** |\n| | Verduras: pimiento 90 g; tomate 55 g; cebolla 55 g; aceite 3 g. Pavo: muslo 100 g; ciruelas 55 g; cebolla 30 g; pasas 10 g; piñones 10 g | Verduras: pimiento 135 g; tomate 80 g; cebolla 80 g; aceite 4 g. Pavo: muslo 125 g; ciruelas 70 g; cebolla 35 g; pasas 10 g; piñones 10 g; fruta 100 g | **Pimiento 225 g; tomate 135 g; cebolla verduras 135 g; aceite 7 g; muslo de pavo 225 g; ciruelas 125 g; cebolla pavo 65 g; pasas 20 g; piñones 20 g** | Calabacín 140 g; aceite 7 g; ajo 5 g. Bacalao 75 g; tomate 45 g; almejas 30 g; mejillones 30 g; cebolla 15 g; aceite 2 g; caldo vegetal | Calabacín 235 g; aceite 12 g; ajo 5 g. Bacalao 95 g; tomate 55 g; almejas 40 g; mejillones 40 g; cebolla 20 g; aceite 2 g; caldo vegetal; yogur 125 g | **Calabacín 375 g; aceite 19 g; ajo 10 g; bacalao 170 g; tomate 100 g; almejas 70 g; mejillones 70 g; cebolla 35 g; aceite marinera 4 g; caldo vegetal** |\n| **Domingo 13** | Empedrado de alubias | Empedrado de alubias + fruta | **Empedrado de alubias** | Ensalada mixta II + parrillada de pescado | Ensalada mixta II + parrillada de pescado + yogur | **Ensalada mixta II + parrillada de pescado** |\n| | Alubias 105 g; tomate 60 g; pollo 30 g; atún 30 g; pimiento 20 g; aceite 2 g | Alubias 145 g; tomate 85 g; pollo 45 g; atún 45 g; pimiento 30 g; aceite 3 g; fruta 100 g | **Alubias 250 g; tomate 145 g; pollo 75 g; atún 75 g; pimiento 50 g; aceite 5 g** | Ensalada: tomate 65 g; lechuga 40 g; apio 30 g; pimiento 30 g; pepino 30 g; aceite 3 g. Pescado: merluza 80 g; rape 60 g; sepia 55 g; aceite 1 g | Ensalada: tomate 65 g; lechuga 40 g; apio 30 g; pimiento 30 g; pepino 30 g; aceite 3 g. Pescado: merluza 125 g; rape 90 g; sepia 85 g; aceite 2 g; yogur 125 g | **Tomate 130 g; lechuga 80 g; apio 60 g; pimiento 60 g; pepino 60 g; aceite ensalada 6 g; merluza 205 g; rape 150 g; sepia 140 g; aceite pescado 3 g** |\n| **Lunes 14** | Macarrones con atún | Macarrones con atún + fruta | **Macarrones con atún** | Verduras a la jardinera + yogur | Verduras a la jardinera + lomo + yogur | **Verduras a la jardinera** |\n| | Macarrones 160 g; tomate 80 g; atún 55 g | Macarrones 190 g; tomate 95 g; atún 65 g; fruta 100 g | **Macarrones 350 g; tomate 175 g; atún 120 g** | Patata 110 g; guisantes 55 g; zanahoria 45 g; cebolla 35 g; aceite 3 g; yogur 125 g | Patata 110 g; guisantes 55 g; zanahoria 45 g; cebolla 35 g; aceite 3 g; lomo 195 g; aceite 4 g; yogur 125 g | **Patata 220 g; guisantes 110 g; zanahoria 90 g; cebolla 70 g; aceite 6 g** |\n| **Martes 15** | Patatas al horno + salmón | Patatas al horno + pollo + fruta | **Patatas al horno** | Tacos de pollo | Ensalada mixta I + tacos de pollo + yogur | **Tacos de pollo** |\n| | Patata 190 g; aceite 10 g; salmón 195 g; aceite 4 g | Patata 240 g; aceite 12 g; pollo 200 g; fruta 100 g | **Patata 430 g; aceite 22 g** | Tacos de pollo 125 g; pan sin gluten 50 g; pollo 30 g; pimiento 30 g; cebolla 10 g | Ensalada: tomate 85 g; pimiento 35 g; lechuga 35 g; rábanos 25 g; aceitunas verdes 15 g; aceite 3 g. Tacos: tacos de pollo 125 g; pan sin gluten 50 g; pollo 30 g; pimiento 30 g; cebolla 10 g; yogur 125 g | **Tacos de pollo 250 g; pan sin gluten 100 g; pollo 60 g; pimiento 60 g; cebolla 20 g** |\n| **Miércoles 16** | Tabouleh de quinoa | Tabouleh de quinoa + salmón + fruta | **Tabouleh de quinoa** | Crema de verduras + huevo duro | Crema de verduras + pavo + yogur | **Crema de verduras** |\n| | Tabouleh 250 g | Tabouleh 250 g; salmón 195 g; aceite 4 g; fruta 100 g | **Tabouleh 500 g** | Patata 60 g; zanahoria 60 g; calabaza 40 g; apio 30 g; puerro 30 g; cebolla 30 g; huevo 80 g | Patata 60 g; zanahoria 60 g; calabaza 40 g; apio 30 g; puerro 30 g; cebolla 30 g; pavo 200 g; yogur 125 g | **Patata 120 g; zanahoria 120 g; calabaza 80 g; apio 60 g; puerro 60 g; cebolla 60 g** |\n| **Jueves 17** | Guisantes con jamón + pollo | Arroz a la cubana + fruta | — | Ensalada griega + tortilla | Ensalada griega + tortilla + yogur | **Ensalada griega + tortilla** |\n| | Guisantes 135 g; jamón serrano 35 g; cebolla 25 g; aceite 3 g; pollo 150 g | Arroz 180 g; huevo 100 g; tomate 70 g; aceite 4 g; fruta 100 g | — | Tomate 120 g; queso Burgos 60 g; cebolla 50 g; aceitunas negras 20 g; aceite 2 g; huevo 125 g; aceite 5 g | Tomate 145 g; queso Burgos 70 g; cebolla 60 g; aceitunas negras 25 g; aceite 3 g; huevo 175 g; aceite 6 g; yogur 125 g | **Tomate 265 g; queso Burgos 130 g; cebolla 110 g; aceitunas negras 45 g; aceite ensalada 5 g; huevo 300 g; aceite tortilla 11 g** |\n| **Viernes 18** | Garbanzos con arroz | Garbanzos con arroz + fruta | **Garbanzos con arroz** | Ensalada de tomate, jamón y mozzarella | Ensalada de tomate, jamón y mozzarella + fruta + yogur | **Ensalada de tomate, jamón y mozzarella** |\n| | Garbanzos 150 g; arroz 75 g; cebolla 50 g; aceite 15 g; ajo 10 g | Garbanzos 200 g; arroz 100 g; cebolla 70 g; aceite 20 g; ajo 10 g; fruta 100 g | **Garbanzos 350 g; arroz 175 g; cebolla 120 g; aceite 35 g; ajo 20 g** | Tomate 175 g; mozzarella 60 g; jamón serrano 60 g; aceite 5 g | Tomate 205 g; mozzarella 70 g; jamón serrano 70 g; aceite 5 g; fruta 100 g; yogur 125 g | **Tomate 380 g; mozzarella 130 g; jamón serrano 130 g; aceite 10 g** |\n",
+      "menu_markdown": "# CUADRO 02 · SEMANA 00 REPETIDA · 2026-12-12 – 2026-12-18\n\n**Origen:** SEMANA 00 del 31/08 al 06/09/2026, copiada sin modificar platos ni cantidades. **Fechas de repetición:** 2026-12-12 a 2026-12-18. La segunda aparición del sábado repite íntegramente el sábado original.\n\n| Toma | Sábado · Almu | Sábado · Fran | Domingo · Almu | Domingo · Fran | Lunes · Almu | Lunes · Fran | Martes · Almu | Martes · Fran | Miércoles · Almu | Miércoles · Fran | Jueves · Almu | Jueves · Fran | Viernes · Almu | Viernes · Fran |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Desayuno** | **Café con leche de soja · 200 g** | **Corn Flakes + leche de soja · 230 g**<br>Leche soja 200 g · Corn Flakes 30 g<br>**Avena · 30 g**<br>**Café cortado · 100 g · opcional**<br>**Fruta · 100 g** | **Café con leche de soja · 200 g** | **Tostada con tomate · 30 g**<br>Pan 25 g · tomate 5 g<br>**Café cortado · 100 g · opcional**<br>**Fruta · 100 g** | **Café con leche de soja · 200 g** | **Corn Flakes + leche de soja · 230 g**<br>Leche soja 200 g · Corn Flakes 30 g<br>**Avena · 30 g**<br>**Café cortado · 100 g · opcional** | **Café con leche de soja · 200 g** | **Tostada integral con jamón York · 80 g**<br>Pan 45 g · jamón York 35 g<br>**Café cortado · 100 g · opcional**<br>**Fruta · 100 g** | **Café con leche de soja · 200 g** | **Tostada con tomate · 30 g**<br>Pan 25 g · tomate 5 g<br>**Café cortado · 100 g · opcional ×2 según PDF** | **Café con leche de soja · 200 g** | **Tostada integral con lomo embuchado · 60 g**<br>Pan 30 g · lomo 30 g<br>**Café cortado · 100 g · opcional**<br>**Fruta · 100 g** | **Café con leche de soja · 200 g** | **Corn Flakes + leche de soja · 230 g**<br>Leche soja 200 g · Corn Flakes 30 g<br>**Café cortado · 100 g · opcional** |\n| **Media mañana** | **Special K + leche descremada · 230 g**<br>Leche 200 g · Special K 30 g<br>**Avena · 40 g**<br>**Fruta · 80 g** | **Tostada integral con jamón York · 80 g**<br>Pan 45 g · jamón York 35 g<br>**Fruta · 200 g** | **Special K + leche descremada · 230 g**<br>Leche 200 g · Special K 30 g<br>**Avena · 40 g**<br>**Fruta · 80 g** | **Tostada integral con jamón serrano · 70 g**<br>Pan 40 g · jamón serrano 30 g<br>**Fruta · 100 g** | **Pan con tomate · 50 g**<br>Pan 40 g · tomate 5 g<br>**Jamón serrano · 30 g**<br>**Fruta · 80 g** | **Tostada integral con jamón York · 80 g**<br>Pan 45 g · jamón York 35 g<br>**Fruta · 200 g** | **Pan con tomate · 50 g**<br>Pan 40 g · tomate 5 g<br>**Queso Burgos · 40 g**<br>**Fruta · 80 g** | **Tostada integral con atún · 70 g**<br>Pan 45 g · atún 25 g<br>**Fruta · 100 g** | **Pan con tomate · 50 g**<br>Pan 40 g · tomate 5 g<br>**Jamón serrano · 30 g**<br>**Fruta · 80 g** | **Tostada integral con jamón York · 60 g**<br>Pan 30 g · jamón York 30 g<br>**Fruta · 100 g** | **Pan con tomate · 50 g**<br>Pan 40 g · tomate 5 g<br>**Queso Burgos · 40 g**<br>**Fruta · 80 g** | **Tostada integral con atún · 70 g**<br>Pan 45 g · atún 25 g<br>**Fruta · 100 g** | **Pan con tomate · 50 g**<br>Pan 40 g · tomate 5 g<br>**Jamón serrano · 30 g**<br>**Fruta · 80 g** | **Tostada integral con jamón York · 60 g**<br>Pan 30 g · jamón York 30 g<br>**Fruta · 100 g** |\n| **Comida** | **Verduras asadas · 200 g**<br>Pimiento 90 g · tomate 55 g · cebolla 55 g<br>**Muslo de pavo con frutos secos · 200 g**<br>Muslo pavo 100 g · ciruelas 55 g · cebolla 30 g · pasas 10 g · piñones 10 g | **Verduras asadas · 300 g**<br>Pimiento 135 g · tomate 80 g · cebolla 80 g<br>**Muslo de pavo con frutos secos · 250 g**<br>Muslo pavo 125 g · ciruelas 70 g · cebolla 35 g · pasas 10 g · piñones 10 g<br>**Fruta · 100 g** | **Empedrado de alubias · 250 g**<br>Alubias 105 g · tomate 60 g · pollo 30 g · atún 30 g · pimiento 20 g | **Empedrado de alubias · 350 g**<br>Alubias 145 g · tomate 85 g · pollo 45 g · atún 45 g · pimiento 30 g<br>**Fruta · 100 g** | **Macarrones con atún · 300 g**<br>Macarrones 160 g · tomate 80 g · atún 55 g | **Macarrones con atún · 350 g**<br>Macarrones 190 g · tomate 95 g · atún 65 g<br>**Fruta · 100 g** | **Patatas al horno · 200 g**<br>Patata 190 g<br>**Salmón plancha · 200 g**<br>Salmón 195 g | **Patatas al horno · 250 g**<br>Patata 240 g<br>**Pechuga de pollo · 200 g**<br>**Fruta · 100 g** | **Tabouleh de quinoa · 250 g** | **Tabouleh de quinoa · 250 g**<br>**Salmón plancha · 200 g**<br>Salmón 195 g<br>**Fruta · 100 g** | **Guisantes con jamón · 200 g**<br>Guisantes 135 g · jamón serrano 35 g · cebolla 25 g<br>**Pechuga de pollo · 150 g** | **Arroz a la cubana · 350 g**<br>Arroz 180 g · huevo 100 g · tomate 70 g<br>**Fruta · 100 g** | **Garbanzos con arroz · 300 g**<br>Garbanzos 150 g · arroz 75 g · cebolla 50 g · ajo 10 g | **Garbanzos con arroz · 400 g**<br>Garbanzos 200 g · arroz 100 g · cebolla 70 g · ajo 10 g<br>**Fruta · 100 g** |\n| **Merienda** | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g | **Queso Burgos · 60 g** | **Tostada integral con atún · 60 g**<br>Pan 40 g · atún 20 g | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g |\n| **Cena** | **Calabacines con orégano · 150 g**<br>Calabacín 140 g · ajo 5 g<br>**Bacalao marinera · 200 g**<br>Bacalao 75 g · tomate 45 g · almejas 30 g · mejillones 30 g · cebolla 15 g · caldo vegetal | **Calabacines con orégano · 250 g**<br>Calabacín 235 g · ajo 5 g<br>**Bacalao marinera · 250 g**<br>Bacalao 95 g · tomate 55 g · almejas 40 g · mejillones 40 g · cebolla 20 g · caldo vegetal<br>**Yogur · 125 g** | **Ensalada mixta II · 200 g**<br>Tomate 65 g · lechuga 40 g · apio 30 g · pimiento 30 g · pepino 30 g<br>**Parrillada de pescado · 200 g**<br>Merluza 80 g · rape 60 g · sepia 55 g | **Ensalada mixta II · 200 g**<br>Tomate 65 g · lechuga 40 g · apio 30 g · pimiento 30 g · pepino 30 g<br>**Parrillada de pescado · 300 g**<br>Merluza 125 g · rape 90 g · sepia 85 g<br>**Yogur · 125 g** | **Verduras a la jardinera · 250 g**<br>Patata 110 g · guisantes 55 g · zanahoria 45 g · cebolla 35 g<br>**Yogur · 125 g** | **Verduras a la jardinera · 250 g**<br>Patata 110 g · guisantes 55 g · zanahoria 45 g · cebolla 35 g<br>**Lomo plancha · 200 g**<br>Lomo 195 g<br>**Yogur · 125 g** | **Tacos de pollo · 250 g**<br>Tacos pollo 125 g · pan sin gluten 50 g · pollo 30 g · pimiento 30 g · cebolla 10 g | **Ensalada mixta I · 200 g**<br>Tomate 85 g · pimiento 35 g · lechuga 35 g · rábanos 25 g · aceitunas verdes 15 g<br>**Tacos de pollo · 250 g**<br>Tacos pollo 125 g · pan sin gluten 50 g · pollo 30 g · pimiento 30 g · cebolla 10 g<br>**Yogur · 125 g** | **Crema de verduras · 250 g**<br>Patata 60 g · zanahoria 60 g · calabaza 40 g · apio 30 g · puerro 30 g · cebolla 30 g<br>**Huevo duro · 80 g** | **Crema de verduras · 250 g**<br>Patata 60 g · zanahoria 60 g · calabaza 40 g · apio 30 g · puerro 30 g · cebolla 30 g<br>**Pechuga de pavo · 200 g**<br>**Yogur · 125 g** | **Ensalada griega · 250 g**<br>Tomate 120 g · queso Burgos 60 g · cebolla 50 g · aceitunas negras 20 g<br>**Tortilla francesa · 130 g**<br>Huevo 125 g | **Ensalada griega · 300 g**<br>Tomate 145 g · queso Burgos 70 g · cebolla 60 g · aceitunas negras 25 g<br>**Tortilla francesa · 180 g**<br>Huevo 175 g<br>**Yogur · 125 g** | **Ensalada de tomate, jamón y mozzarella · 300 g**<br>Tomate 175 g · mozzarella 60 g · jamón serrano 60 g | **Ensalada de tomate, jamón y mozzarella · 350 g**<br>Tomate 205 g · mozzarella 70 g · jamón serrano 70 g<br>**Fruta · 100 g**<br>**Yogur · 125 g** |\n"
     },
-    "periodo_20261119_ciclo2": {
-      "main_markdown": "# CUADRO 01 · MENÚ APROBADO · 2026-11-26 a 2026-12-02\n\n**Platos aprobados por Almu y Fran.** Cantidades históricas como base; las no documentadas figuran como pendientes. TOTAL solo incluye preparación conjunta, no complementos individuales.\n\n| Día | Comida Almu | Comida Fran | Comida TOTAL | Cena Almu | Cena Fran | Cena TOTAL |\n|---|---|---|---|---|---|---|\n| **Jueves 26** | Ensalada de tomate y aceitunas + tacos de pollo 250 g† | Ensalada de tomate y aceitunas + tacos de pollo 350 g† | Tacos 600 g preparados; desglose de preparado de Almu y 7 g del de Fran sin atribuir; ensalada pendiente | Crepes de salmón (ración por revisar) | Crepes de salmón (ración por revisar) | Cantidades pendientes |\n| **Viernes 27** | Tortellini con champiñones 250 g† | Tortellini con champiñones 350 g† | Tortellini 300 g · champiñones 120 g · jamón York 75 g · cebolla 60 g · queso 45 g | Ensalada mixta II 200 g + parrillada de pescado 200 g† | Ensalada mixta II 200 g + parrillada de pescado 300 g† | Ensalada: tomate 130 g · lechuga 80 g · apio 60 g · pimiento 60 g · pepino 60 g; merluza 205 g · rape 150 g · sepia 140 g |\n| **Sábado 28** | Patatas guisadas 250 g + huevo escalfado 60 g† | Patatas guisadas 400 g + huevo escalfado 60 g† | Patata 295 g · tomate 145 g · cebolla 145 g · pimiento 60 g · huevo 120 g | Bocadillo de hamburguesa con cheddar + crema de verduras (porciones por revisar) | Mismo plato (porciones por revisar) | Cantidades y receta de crema pendientes |\n| **Domingo 29** | Picadillo de patatas con atún y huevo 250 g† | Picadillo 400 g† | Patata 225 g · tomate 140 g · huevo 130 g · atún 80 g · pimiento 70 g | Verduras asadas 150 g + sepia 200 g† | Verduras asadas 200 g + sepia 200 g† | Pimiento 155 g · tomate 95 g · cebolla 95 g · sepia ≈380 g netos según desglose previo |\n| **Lunes 30** | Patatas al horno 200 g + pollo al curry 150 g† | Patatas al horno 200 g + pollo al curry 200 g† | Patata 380 g · pechuga pollo 250 g · cebolla 100 g · curry (sin gramos) | Tostadas integrales con atún (porción por revisar) | Tostadas integrales con atún (porción por revisar) | Pan integral y atún, cantidades pendientes |\n| **Martes 1** | Tabulé de quinoa 250 g† | Tabulé de quinoa 250 g† | Tabulé preparado 500 g; ingredientes según receta archivada | Tacos de pollo 250 g† | Tacos de pollo 350 g† | Tacos preparados 600 g; cantidades de compra pendientes |\n| **Miércoles 2** | Ensalada de patatas y atún 300 g† | Ensalada de patatas y atún 450 g† | Patata 460 g · atún 150 g · huevo 125 g | — (fuera del periodo) | — (fuera del periodo) | — |\n",
-      "menu_markdown": "# CUADRO 02 · CINCO TOMAS · 2026-11-26 a 2026-12-02\n\n**Desayuno, media mañana y merienda:** se conservan los cuadros previos. **Desde el 26/11: prolongación provisional del patrón semanal anterior, sin PDF nuevo.** Comida y cena según menú aprobado; fin del menú el 02/12 después de la comida.\n\n| Toma | Jueves Almu | Jueves Fran | Viernes Almu | Viernes Fran | Sábado Almu | Sábado Fran | Domingo Almu | Domingo Fran | Lunes Almu | Lunes Fran | Martes Almu | Martes Fran | Miércoles Almu | Miércoles Fran |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **Desayuno** | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 30 g + lomo curado 30 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; avena 50 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 40 g + tomate 5 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Corn Flakes 30 g + leche de soja 200 g; avena 50 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 45 g + jamón York 35 g; ciruelas 30 g; café cortado opcional | Corn Flakes 30 g + leche de soja 200 g; copos de avena 20 g; kiwi 60 g | Tostadas integrales 25 g + tomate 5 g; ciruelas 30 g; café cortado opcional |\n| **Media mañana** | Pan integral 40 g + tomate 5 g + queso Burgos 40 g | Bocadillo: pan integral 70 g + jamón serrano 60 g; fruta 100 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 85 g + jamón York 35 g + tomate 35 g; fruta 100 g | Tostadas integrales 30 g + jamón York 30 g | Tortas de maíz 30 g + fruta 200 g | Tostadas integrales 30 g + jamón York 30 g | Tortas de maíz 30 g + fruta 200 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 85 g + jamón York 35 g + tomate 35 g; fruta 100 g | Pan integral 40 g + tomate 5 g + queso Burgos 40 g | Bocadillo: pan integral 70 g + jamón serrano 60 g; fruta 100 g | Pan integral 40 g + tomate 5 g + jamón serrano 30 g | Bocadillo: pan integral 80 g + pechuga pollo 55 g + lechuga 15 g; fruta 100 g |\n| **Comida** | Ensalada de tomate y aceitunas + tacos de pollo 250 g† | Ensalada de tomate y aceitunas + tacos de pollo 350 g† | Tortellini con champiñones 250 g† | Tortellini con champiñones 350 g† | Patatas guisadas 250 g + huevo escalfado 60 g† | Patatas guisadas 400 g + huevo escalfado 60 g† | Picadillo de patatas con atún y huevo 250 g† | Picadillo 400 g† | Patatas al horno 200 g + pollo al curry 150 g† | Patatas al horno 200 g + pollo al curry 200 g† | Tabulé de quinoa 250 g† | Tabulé de quinoa 250 g† | Ensalada de patatas y atún 300 g† | Ensalada de patatas y atún 450 g† |\n| **Merienda** | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Queso Burgos 60 g + fruta 100 g | Fruta de temporada 150 g | Queso Burgos 60 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | Fruta de temporada 150 g | Tortas de maíz 30 g + fruta 100 g | — · fuera del periodo | — · fuera del periodo |\n| **Cena** | Crepes de salmón (ración por revisar) | Crepes de salmón (ración por revisar) | Ensalada mixta II 200 g + parrillada de pescado 200 g† | Ensalada mixta II 200 g + parrillada de pescado 300 g† | Bocadillo de hamburguesa con cheddar + crema de verduras (porciones por revisar) | Mismo plato (porciones por revisar) | Verduras asadas 150 g + sepia 200 g† | Verduras asadas 200 g + sepia 200 g† | Tostadas integrales con atún (porción por revisar) | Tostadas integrales con atún (porción por revisar) | Tacos de pollo 250 g† | Tacos de pollo 350 g† | — · fuera del periodo | — · fuera del periodo |\n"
+    "semana00_repetida_sabado2": {
+      "main_markdown": "# CUADRO 01 · SEMANA 00 REPETIDA · 2026-12-19 – 2026-12-19\n\n**Origen:** SEMANA 00 del 31/08 al 06/09/2026, copiada sin modificar platos ni cantidades. **Fechas de repetición:** 2026-12-19 a 2026-12-19. La segunda aparición del sábado repite íntegramente el sábado original.\n\n| Día | Comida Almu | Comida Fran | Comida total | Cena Almu | Cena Fran | Cena total |\n|---|---|---|---|---|---|---|\n| **Sábado 19** | Verduras asadas + muslos de pavo con frutos secos | Verduras asadas + muslos de pavo con frutos secos + fruta | **Verduras asadas + muslos de pavo con frutos secos** | Calabacines con orégano + bacalao marinera | Calabacines con orégano + bacalao marinera + yogur | **Calabacines con orégano + bacalao marinera** |\n| | Verduras: pimiento 90 g; tomate 55 g; cebolla 55 g; aceite 3 g. Pavo: muslo 100 g; ciruelas 55 g; cebolla 30 g; pasas 10 g; piñones 10 g | Verduras: pimiento 135 g; tomate 80 g; cebolla 80 g; aceite 4 g. Pavo: muslo 125 g; ciruelas 70 g; cebolla 35 g; pasas 10 g; piñones 10 g; fruta 100 g | **Pimiento 225 g; tomate 135 g; cebolla verduras 135 g; aceite 7 g; muslo de pavo 225 g; ciruelas 125 g; cebolla pavo 65 g; pasas 20 g; piñones 20 g** | Calabacín 140 g; aceite 7 g; ajo 5 g. Bacalao 75 g; tomate 45 g; almejas 30 g; mejillones 30 g; cebolla 15 g; aceite 2 g; caldo vegetal | Calabacín 235 g; aceite 12 g; ajo 5 g. Bacalao 95 g; tomate 55 g; almejas 40 g; mejillones 40 g; cebolla 20 g; aceite 2 g; caldo vegetal; yogur 125 g | **Calabacín 375 g; aceite 19 g; ajo 10 g; bacalao 170 g; tomate 100 g; almejas 70 g; mejillones 70 g; cebolla 35 g; aceite marinera 4 g; caldo vegetal** |\n",
+      "menu_markdown": "# CUADRO 02 · SEMANA 00 REPETIDA · 2026-12-19 – 2026-12-19\n\n**Origen:** SEMANA 00 del 31/08 al 06/09/2026, copiada sin modificar platos ni cantidades. **Fechas de repetición:** 2026-12-19 a 2026-12-19. La segunda aparición del sábado repite íntegramente el sábado original.\n\n| Toma | Sábado · Almu | Sábado · Fran |\n| --- | --- | --- |\n| **Desayuno** | **Café con leche de soja · 200 g** | **Corn Flakes + leche de soja · 230 g**<br>Leche soja 200 g · Corn Flakes 30 g<br>**Avena · 30 g**<br>**Café cortado · 100 g · opcional**<br>**Fruta · 100 g** |\n| **Media mañana** | **Special K + leche descremada · 230 g**<br>Leche 200 g · Special K 30 g<br>**Avena · 40 g**<br>**Fruta · 80 g** | **Tostada integral con jamón York · 80 g**<br>Pan 45 g · jamón York 35 g<br>**Fruta · 200 g** |\n| **Comida** | **Verduras asadas · 200 g**<br>Pimiento 90 g · tomate 55 g · cebolla 55 g<br>**Muslo de pavo con frutos secos · 200 g**<br>Muslo pavo 100 g · ciruelas 55 g · cebolla 30 g · pasas 10 g · piñones 10 g | **Verduras asadas · 300 g**<br>Pimiento 135 g · tomate 80 g · cebolla 80 g<br>**Muslo de pavo con frutos secos · 250 g**<br>Muslo pavo 125 g · ciruelas 70 g · cebolla 35 g · pasas 10 g · piñones 10 g<br>**Fruta · 100 g** |\n| **Merienda** | **Queso Burgos · 60 g** | **Sándwich de pavo · 130 g**<br>Pan 70 g · pavo 35 g · lechuga 25 g |\n| **Cena** | **Calabacines con orégano · 150 g**<br>Calabacín 140 g · ajo 5 g<br>**Bacalao marinera · 200 g**<br>Bacalao 75 g · tomate 45 g · almejas 30 g · mejillones 30 g · cebolla 15 g · caldo vegetal | **Calabacines con orégano · 250 g**<br>Calabacín 235 g · ajo 5 g<br>**Bacalao marinera · 250 g**<br>Bacalao 95 g · tomate 55 g · almejas 40 g · mejillones 40 g · cebolla 20 g · caldo vegetal<br>**Yogur · 125 g** |\n"
     }
   },
   "shopping": {
-    "titulo": "Almu + Fran · sábado 28 desayuno a martes 1 cena · sin comida domingo 29",
-    "list_id": "COMPRA_20261128_DESAYUNO_20261201_CENA_SIN_D29_COMIDA",
+    "titulo": "Compra SEMANA 00 repetida · 12–19 diciembre 2026 · pendiente de consolidación",
+    "list_id": "COMPRA_20261212_20261219_PENDIENTE",
     "dias": [
-      "S28",
-      "D29",
-      "L30",
-      "M01"
+      "S12",
+      "D13",
+      "L14",
+      "M15",
+      "X16",
+      "J17",
+      "V18",
+      "S19"
     ],
-    "csv": "Fruta de temporada | Comprar aproximadamente 1,8 kg | 1600 g;S28 D29 L30 M01\nKiwi | Unas 4 unidades según tamaño | 240 g;S28 D29 L30 M01\nCiruelas | 2–4 unidades según tamaño | 120 g;S28 D29 L30 M01\nPatata | Comprar 1 kg | 855 g;S28 L30\nTomate fresco | Comprar unos 450 g | 380 g;S28 D29 L30 M01\nCebolla | Comprar unos 400 g (2–3 unidades) | 364 g;S28 D29 L30 M01\nPimiento | 287 g cuantificados, además de 1 rojo + 1 verde del tabulé | 287 g;S28 D29 M01\nCalabacín | 1 pequeño, al menos 110 g | 110 g;S28\nZanahoria | 110 g para la crema + 1 unidad para el tabulé | 110 g;S28\nJamón York | Paquete de al menos 130 g | 130 g;S28 D29 L30 M01\nJamón serrano | Paquete de al menos 90 g | 90 g;L30 M01\nHamburguesa de ternera | 260 g en total (180 g Almu + 80 g Fran, referencia aprobada) | 260 g;S28\nPechuga de pollo | Comprar unos 500 g | 497 g;L30 M01\nTacos de pollo (preparado de Almu) | 125 g, producto separado de la pechuga fresca | 125 g;M01\nSepia | Comprar unos 400 g | 380 g;D29\nHuevo | 120 g útiles, orientativamente 2 huevos grandes | 120 g;S28\nQueso de Burgos | Un envase de al menos 160 g | 160 g;S28 D29 M01\nQueso cheddar | 50 g orientativos para dos bocadillos | 50 g;S28\nPan integral / tostadas | Comprar unos 600 g | 545 g;S28 D29 L30 M01\nPan para bocadillo de hamburguesa | 180 g orientativos (dos raciones de 90 g) | 180 g;S28\nPan sin gluten | 50 g para los tacos de Almu | 50 g;M01\nCereales Corn Flakes | 180 g | 180 g;S28 D29 L30 M01\nCopos de avena | 180 g | 180 g;S28 D29 L30 M01\nTortas de maíz | 120 g | 120 g;S28 D29 L30 M01\nAtún en conserva | 55 g escurridos | 55 g;L30\nQuinoa | 1 vaso para el tabulé | 1 vaso;M01\nCaldo de verduras | 2 vasos + 2 o 3 cucharadas para el aliño | 2 vasos + 2–3 cucharadas;M01\nPimiento rojo | 1 unidad para el tabulé, además del pimiento cuantificado en otros platos | 1 unidad;M01\nPimiento verde | 1 unidad para el tabulé, además del pimiento cuantificado en otros platos | 1 unidad;M01\nZanahoria para tabulé | 1 unidad | 1 unidad;M01\nCebolleta | 1 unidad no muy grande | 1 unidad;M01\nVinagre blanco | 1 o 2 cucharadas (solo si falta en casa) | 1–2 cucharadas;M01\nPasas | 1 puñadito | 1 puñadito;M01\nMenta fresca / salsa de menta | Unas hojas o 1 cucharadita de salsa de menta | cantidad doméstica;M01\nCurry | Cantidad no indicada (solo si falta en casa) | sin gramos;L30\nRomero | Cantidad no indicada (solo si falta en casa) | sin gramos;L30\nAjo | Cantidad no indicada (solo si falta en casa) | sin gramos;S28\nHierbas aromáticas | Cantidad no indicada (solo si faltan en casa) | sin gramos;S28\nPimienta negra | Cantidad no indicada (solo si falta en casa) | sin gramos;S28\n",
-    "uses": {
-      "Fruta de temporada": [
-        "S28 · Media mañana de Fran",
-        "S28 · Merienda",
-        "D29 · Media mañana de Fran",
-        "D29 · Merienda",
-        "L30 · Media mañana de Fran",
-        "L30 · Merienda",
-        "M01 · Media mañana de Fran",
-        "M01 · Merienda"
-      ],
-      "Kiwi": [
-        "S28 · Desayuno de Almu",
-        "D29 · Desayuno de Almu",
-        "L30 · Desayuno de Almu",
-        "M01 · Desayuno de Almu"
-      ],
-      "Ciruelas": [
-        "S28 · Desayuno de Fran",
-        "D29 · Desayuno de Fran",
-        "L30 · Desayuno de Fran",
-        "M01 · Desayuno de Fran"
-      ],
-      "Patata": [
-        "S28 · Patatas guisadas",
-        "S28 · Crema de verduras (base histórica)",
-        "L30 · Patatas al horno"
-      ],
-      "Tomate fresco": [
-        "S28 · Patatas guisadas",
-        "S28 · Crema de verduras (base histórica)",
-        "D29 · Desayuno de Fran",
-        "D29 · Verduras asadas",
-        "L30 · Media mañana",
-        "M01 · Media mañana de Almu"
-      ],
-      "Cebolla": [
-        "S28 · Patatas guisadas",
-        "D29 · Verduras asadas",
-        "L30 · Pollo al curry",
-        "M01 · Tacos de pollo"
-      ],
-      "Pimiento": [
-        "S28 · Patatas guisadas",
-        "D29 · Verduras asadas",
-        "M01 · Tacos de pollo"
-      ],
-      "Calabacín": [
-        "S28 · Crema de verduras (base histórica)"
-      ],
-      "Zanahoria": [
-        "S28 · Crema de verduras (base histórica)"
-      ],
-      "Jamón York": [
-        "S28 · Media mañana de Almu",
-        "D29 · Media mañana de Almu",
-        "L30 · Media mañana de Fran",
-        "M01 · Desayuno de Fran"
-      ],
-      "Jamón serrano": [
-        "L30 · Media mañana de Almu",
-        "M01 · Media mañana de Fran"
-      ],
-      "Hamburguesa de ternera": [
-        "S28 · Bocadillos de hamburguesa"
-      ],
-      "Pechuga de pollo": [
-        "L30 · Pollo al curry",
-        "M01 · Tacos de pollo"
-      ],
-      "Tacos de pollo (preparado de Almu)": [
-        "M01 · Tacos de pollo"
-      ],
-      "Sepia": [
-        "D29 · Sepia a la plancha"
-      ],
-      "Huevo": [
-        "S28 · Huevos escalfados"
-      ],
-      "Queso de Burgos": [
-        "S28 · Merienda de Fran",
-        "D29 · Merienda de Fran",
-        "M01 · Media mañana de Almu"
-      ],
-      "Queso cheddar": [
-        "S28 · Dos bocadillos de hamburguesa (estimación)"
-      ],
-      "Pan integral / tostadas": [
-        "S28 · Media mañana de Almu",
-        "D29 · Desayuno de Fran",
-        "D29 · Media mañana de Almu",
-        "L30 · Media mañana",
-        "L30 · Tostadas integrales con atún",
-        "M01 · Desayuno de Fran",
-        "M01 · Media mañana",
-        "M01 · Tacos de pollo de Fran"
-      ],
-      "Pan para bocadillo de hamburguesa": [
-        "S28 · Dos bocadillos de hamburguesa (estimación)"
-      ],
-      "Pan sin gluten": [
-        "M01 · Tacos de pollo de Almu"
-      ],
-      "Cereales Corn Flakes": [
-        "S28 · Desayuno",
-        "D29 · Desayuno de Almu",
-        "L30 · Desayuno",
-        "M01 · Desayuno de Almu"
-      ],
-      "Copos de avena": [
-        "S28 · Desayuno",
-        "D29 · Desayuno de Almu",
-        "L30 · Desayuno",
-        "M01 · Desayuno de Almu"
-      ],
-      "Tortas de maíz": [
-        "S28 · Media mañana de Fran",
-        "D29 · Media mañana de Fran",
-        "L30 · Merienda de Fran",
-        "M01 · Merienda de Fran"
-      ],
-      "Atún en conserva": [
-        "L30 · Tostadas integrales con atún"
-      ],
-      "Quinoa": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Caldo de verduras": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Pimiento rojo": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Pimiento verde": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Zanahoria para tabulé": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Cebolleta": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Vinagre blanco": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Pasas": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Menta fresca / salsa de menta": [
-        "M01 · Tabulé de quinoa"
-      ],
-      "Curry": [
-        "L30 · Pollo al curry"
-      ],
-      "Romero": [
-        "L30 · Patatas al horno"
-      ],
-      "Ajo": [
-        "S28 · Patatas guisadas"
-      ],
-      "Hierbas aromáticas": [
-        "S28 · Patatas guisadas"
-      ],
-      "Pimienta negra": [
-        "S28 · Patatas guisadas"
-      ]
-    },
+    "csv": "",
+    "uses": {},
     "retailer_plan": {
       "status": "pendiente",
       "items": {}
     },
-    "estado": "CARGADA_POR_SOLICITUD_EXPRESA_SIN_REVISION_DIARIA",
+    "estado": "PENDIENTE_DE_REVISION_Y_CONSOLIDACION",
     "periodo": {
-      "inicio": "2026-11-28",
+      "inicio": "2026-12-12",
       "inicio_toma": "Desayuno",
-      "fin": "2026-12-01",
-      "fin_toma": "Cena",
-      "exclusiones": [
-        "2026-11-29 · Comida completa"
-      ]
+      "fin": "2026-12-19",
+      "fin_toma": "Cena"
     },
     "notas": [
-      "Se incluye desde el desayuno del sábado 28/11/2026 hasta la cena del martes 01/12/2026.",
-      "La comida completa del domingo 29/11/2026 queda excluida por indicación expresa del usuario.",
-      "Café, cualquier leche, aceite/AOVE y sal excluidos.",
-      "La crema de verduras del sábado se calcula con la referencia histórica del puré: patata 180 g, calabacín 110 g, zanahoria 110 g y tomate 90 g.",
-      "Bocadillos de hamburguesa: carne 260 g según ración ya aprobada; pan 180 g y cheddar 50 g son estimaciones de compra para dos bocadillos, no nueva prescripción nutricional.",
-      "Tostadas con atún del lunes: referencia histórica conjunta 95 g de pan + 55 g de atún; no se añaden yogur ni fruta porque el menú vigente no los incluye en esa cena.",
-      "Tabulé del martes: ingredientes de la receta archivada se conservan en medidas domésticas; no se convierten a gramos.",
-      "Tacos del martes: preparado de Almu 125 g se compra por separado; pechuga fresca 247 g + pimiento 72 g + cebolla 24 g + pan sin gluten 50 g + pan integral 70 g. Quedan diferencias históricas de 5 g en Almu y 7 g en Fran sin atribuir.",
-      "No se descuentan existencias domésticas porque no se conoce el stock actual."
-    ],
-    "referencia_compra": "COMPRA_20261128_DESAYUNO_20261201_CENA_SIN_D29_COMIDA_20261128_065313.md",
-    "nota_usos": "Usos vinculados por fecha. D29 Comida no aparece en ninguna línea."
+      "El usuario solicitó repetir la SEMANA 00, no aprobó aún una nueva compra. La compra anterior se conserva en su histórico y estados compartidos.",
+      "La compra de este ciclo no se ha consolidado para evitar presentar productos de noviembre como compras de diciembre.",
+      "Café, todas las leches, AOVE/aceites y sal se excluyen al preparar una nueva compra."
+    ]
   },
   "recipes": {
     "ensalada_patatas_atun": {
@@ -756,96 +583,46 @@
         "Ajo, sin cantidad indicada en los ingredientes"
       ],
       "elaboracion": "Cocer las lentejas en agua con una pizca de sal hasta que estén tiernas. Preparar un sofrito con pimiento, zanahoria, ajo y cebolla picados muy pequeños. Añadir el tomate troceado. Retirar el sofrito del fuego, incorporar una pizca de harina, verterlo sobre las lentejas y cocer a fuego lento unos 10 minutos."
+    },
+    "semana00_tacos_pollo": {
+      "nombre": "Tacos de pollo · SEMANA 00",
+      "fuente": "Receta archivada; cantidades individuales extraídas del Cuadro 02 aprobado de SEMANA 00",
+      "elaboracion": "Preparar los tacos con pollo, pan sin gluten, pimiento y cebolla según la pauta.",
+      "nota": "Esta repetición emplea las porciones originales de SEMANA 00 para ambos; no aplica el ajuste de Fran de noviembre de 2026."
     }
   },
   "calendario_21_dias": {
-    "archivo": "data/plan_21_dias_20261116181308.json",
-    "desde": "2026-11-04",
-    "hasta": "2026-11-25",
     "estado": "LEGADO_HISTORICO_NO_OPERATIVO",
-    "compra": "PUBLICADA_POR_SOLICITUD_EXPRESA",
-    "revision_compra": "data/revision_compra_21_dias_20261105_064248.json",
-    "aprobacion_cuadro02": "2026-11-05",
-    "nota": "Única fuente operativa data/menu_14_dias.json"
+    "nota": "Fuente única: data/menu_14_dias.json; repetir SEMANA 00 12–19 diciembre 2026"
   },
   "recetas_vinculadas": {
-    "2026-11-19": {
+    "2026-12-12": {
       "Comida": {
         "almu": [
-          "202611_cuscus_pollo_curry"
+          "verduras_asadas"
         ],
         "fran": [
-          "202611_cuscus_pollo_curry"
+          "verduras_asadas"
         ]
-      },
+      }
+    },
+    "2026-12-13": {
       "Cena": {
         "almu": [
-          "crema_naranja"
+          "ensalada_mixta_ii"
         ],
         "fran": [
-          "crema_naranja"
+          "ensalada_mixta_ii"
         ]
       }
     },
-    "2026-11-20": {
+    "2026-12-14": {
       "Comida": {
         "almu": [
-          "202611_patatas_horno",
-          "202611_salmon_plancha"
+          "macarrones_atun"
         ],
         "fran": [
-          "202611_patatas_horno",
-          "202611_salmon_plancha"
-        ]
-      },
-      "Cena": {
-        "almu": [
-          "cogollos_anchoas",
-          "tortilla_francesa"
-        ],
-        "fran": [
-          "cogollos_anchoas",
-          "tortilla_francesa"
-        ]
-      }
-    },
-    "2026-11-21": {
-      "Comida": {
-        "almu": [
-          "tortellini_champinones"
-        ],
-        "fran": [
-          "tortellini_champinones"
-        ]
-      }
-    },
-    "2026-11-27": {
-      "Comida": {
-        "almu": [
-          "tortellini_champinones"
-        ],
-        "fran": [
-          "tortellini_champinones"
-        ]
-      }
-    },
-    "2026-11-22": {
-      "Comida": {
-        "almu": [
-          "202611_arroz_marinera"
-        ],
-        "fran": [
-          "202611_arroz_marinera"
-        ]
-      }
-    },
-    "2026-11-23": {
-      "Comida": {
-        "almu": [
-          "ensalada_patatas_atun"
-        ],
-        "fran": [
-          "ensalada_patatas_atun"
+          "macarrones_atun"
         ]
       },
       "Cena": {
@@ -857,668 +634,347 @@
         ]
       }
     },
-    "2026-12-02": {
+    "2026-12-15": {
       "Comida": {
         "almu": [
-          "ensalada_patatas_atun"
+          "patatas_horno",
+          "salmon_plancha"
         ],
         "fran": [
-          "ensalada_patatas_atun"
-        ]
-      }
-    },
-    "2026-11-24": {
-      "Cena": {
-        "almu": [
-          "crema_naranja"
-        ],
-        "fran": [
-          "crema_naranja"
-        ]
-      }
-    },
-    "2026-11-25": {
-      "Comida": {
-        "almu": [
-          "tabouleh_quinoa"
-        ],
-        "fran": [
-          "tabouleh_quinoa"
-        ]
-      }
-    },
-    "2026-12-01": {
-      "Comida": {
-        "almu": [
-          "tabouleh_quinoa"
-        ],
-        "fran": [
-          "tabouleh_quinoa"
+          "patatas_horno"
         ]
       },
       "Cena": {
         "almu": [
-          "tacos_pollo"
+          "semana00_tacos_pollo"
         ],
         "fran": [
-          "tacos_pollo"
+          "semana00_tacos_pollo"
         ]
       }
     },
-    "2026-11-26": {
+    "2026-12-16": {
       "Comida": {
         "almu": [
-          "tacos_pollo"
+          "tabouleh_quinoa"
         ],
         "fran": [
-          "tacos_pollo"
+          "tabouleh_quinoa"
         ]
       }
     },
-    "2026-11-28": {
-      "Comida": {
+    "2026-12-17": {
+      "Cena": {
         "almu": [
-          "202611_patatas_guisadas",
-          "202611_huevo_escalfado"
+          "tortilla_francesa"
         ],
         "fran": [
-          "202611_patatas_guisadas",
-          "202611_huevo_escalfado"
+          "tortilla_francesa"
         ]
       }
     },
-    "2026-11-29": {
+    "2026-12-18": {
       "Comida": {
         "almu": [
-          "202611_picadillo_patatas_atun"
+          "garbanzos_arroz"
         ],
         "fran": [
-          "202611_picadillo_patatas_atun"
+          "garbanzos_arroz"
         ]
       }
     },
-    "2026-11-30": {
+    "2026-12-19": {
       "Comida": {
         "almu": [
-          "202611_patatas_horno",
-          "202611_pollo_curry"
+          "verduras_asadas"
         ],
         "fran": [
-          "202611_patatas_horno",
-          "202611_pollo_curry"
+          "verduras_asadas"
         ]
       }
     }
   },
   "recetas_por_racion": {
-    "2026-11-19": {
+    "2026-12-12": {
       "Comida": {
         "almu": {
-          "202611_cuscus_pollo_curry": {
-            "nombre": "Cuscús con pollo al curry",
-            "racion_g": 250,
+          "verduras_asadas": {
+            "nombre": "Verduras asadas · 200 g",
+            "racion_g": 200,
             "ingredientes": [
-              "Cuscús con pollo, plato preparado 250 g"
+              "Pimiento 90 g",
+              "tomate 55 g",
+              "cebolla 55 g"
             ],
-            "nota": "La receta completa con 125 g de cuscús no equivale a una ración individual. Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-12."
           }
         },
         "fran": {
-          "202611_cuscus_pollo_curry": {
-            "nombre": "Cuscús con pollo al curry",
-            "racion_g": 350,
+          "verduras_asadas": {
+            "nombre": "Verduras asadas · 300 g",
+            "racion_g": 300,
             "ingredientes": [
-              "Cuscús con pollo, plato preparado 350 g"
+              "Pimiento 135 g",
+              "tomate 80 g",
+              "cebolla 80 g"
             ],
-            "nota": "Receta completa, NO ración individual: pechuga de pollo 1 ud.; cebolla 1 ud.; medio pimiento rojo y medio verde; zanahoria grande 1 ud.; ajo 1 diente; cuscús 125 g; mantequilla; curry; AOVE; sal y pimienta Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      },
-      "Cena": {
-        "almu": {
-          "crema_naranja": {
-            "nombre": "Crema naranja",
-            "racion_g": 200,
-            "ingredientes": [
-              "Calabaza 130 g",
-              "Zanahoria 65 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "crema_naranja": {
-            "nombre": "Crema naranja",
-            "racion_g": 200,
-            "ingredientes": [
-              "Calabaza 130 g",
-              "Zanahoria 65 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-12."
           }
         }
       }
     },
-    "2026-11-20": {
-      "Comida": {
+    "2026-12-13": {
+      "Cena": {
         "almu": {
-          "202611_patatas_horno": {
-            "nombre": "Patatas al horno",
+          "ensalada_mixta_ii": {
+            "nombre": "Ensalada mixta II · 200 g",
             "racion_g": 200,
             "ingredientes": [
-              "Patata 190 g",
-              "Aceite de oliva 10 g"
+              "Tomate 65 g",
+              "lechuga 40 g",
+              "apio 30 g",
+              "pimiento 30 g",
+              "pepino 30 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_salmon_plancha": {
-            "nombre": "Salmón a la plancha",
-            "racion_g": 150,
-            "ingredientes": [
-              "Salmón 145 g",
-              "Aceite de oliva 3 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-13."
           }
         },
         "fran": {
-          "202611_patatas_horno": {
-            "nombre": "Patatas al horno",
+          "ensalada_mixta_ii": {
+            "nombre": "Ensalada mixta II · 200 g",
             "racion_g": 200,
             "ingredientes": [
-              "Patatas 190 g",
-              "Aceite de oliva 10 g"
+              "Tomate 65 g",
+              "lechuga 40 g",
+              "apio 30 g",
+              "pimiento 30 g",
+              "pepino 30 g"
             ],
-            "nota": "Con romero Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_salmon_plancha": {
-            "nombre": "Salmón a la plancha",
-            "racion_g": 200,
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-13."
+          }
+        }
+      }
+    },
+    "2026-12-14": {
+      "Comida": {
+        "almu": {
+          "macarrones_atun": {
+            "nombre": "Macarrones con atún · 300 g",
+            "racion_g": 300,
             "ingredientes": [
-              "Salmón 195 g",
-              "Aceite de oliva 4 g"
+              "Macarrones 160 g",
+              "tomate 80 g",
+              "atún 55 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-14."
+          }
+        },
+        "fran": {
+          "macarrones_atun": {
+            "nombre": "Macarrones con atún · 350 g",
+            "racion_g": 350,
+            "ingredientes": [
+              "Macarrones 190 g",
+              "tomate 95 g",
+              "atún 65 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-14."
           }
         }
       },
       "Cena": {
         "almu": {
-          "cogollos_anchoas": {
-            "nombre": "Cogollos con anchoas",
-            "racion_g": 200,
+          "jardinera": {
+            "nombre": "Verduras a la jardinera · 250 g",
+            "racion_g": 250,
             "ingredientes": [
-              "Cogollos 160 g",
-              "Anchoas 40 g"
+              "Patata 110 g",
+              "guisantes 55 g",
+              "zanahoria 45 g",
+              "cebolla 35 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          },
-          "tortilla_francesa": {
-            "nombre": "Tortilla francesa",
-            "racion_g": 120,
-            "ingredientes": [
-              "Huevo 115 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-14."
           }
         },
         "fran": {
-          "cogollos_anchoas": {
-            "nombre": "Cogollos con anchoas",
+          "jardinera": {
+            "nombre": "Verduras a la jardinera · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Patata 110 g",
+              "guisantes 55 g",
+              "zanahoria 45 g",
+              "cebolla 35 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-14."
+          }
+        }
+      }
+    },
+    "2026-12-15": {
+      "Comida": {
+        "almu": {
+          "patatas_horno": {
+            "nombre": "Patatas al horno · 200 g",
             "racion_g": 200,
             "ingredientes": [
-              "Cogollos 160 g",
-              "Anchoas 40 g"
+              "Patata 190 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-15."
           },
+          "salmon_plancha": {
+            "nombre": "Salmón plancha · 200 g",
+            "racion_g": 200,
+            "ingredientes": [
+              "Salmón 195 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-15."
+          }
+        },
+        "fran": {
+          "patatas_horno": {
+            "nombre": "Patatas al horno · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Patata 240 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-15."
+          }
+        }
+      },
+      "Cena": {
+        "almu": {
+          "semana00_tacos_pollo": {
+            "nombre": "Tacos de pollo · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Tacos pollo 125 g",
+              "pan sin gluten 50 g",
+              "pollo 30 g",
+              "pimiento 30 g",
+              "cebolla 10 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-15."
+          }
+        },
+        "fran": {
+          "semana00_tacos_pollo": {
+            "nombre": "Tacos de pollo · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Tacos pollo 125 g",
+              "pan sin gluten 50 g",
+              "pollo 30 g",
+              "pimiento 30 g",
+              "cebolla 10 g"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-15."
+          }
+        }
+      }
+    },
+    "2026-12-16": {
+      "Comida": {
+        "almu": {
+          "tabouleh_quinoa": {
+            "nombre": "Tabouleh de quinoa · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Plato según el Cuadro 02 original; sin desglose individual adicional"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-16."
+          }
+        },
+        "fran": {
+          "tabouleh_quinoa": {
+            "nombre": "Tabouleh de quinoa · 250 g",
+            "racion_g": 250,
+            "ingredientes": [
+              "Plato según el Cuadro 02 original; sin desglose individual adicional"
+            ],
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-16."
+          }
+        }
+      }
+    },
+    "2026-12-17": {
+      "Cena": {
+        "almu": {
           "tortilla_francesa": {
-            "nombre": "Tortilla francesa",
+            "nombre": "Tortilla francesa · 130 g",
             "racion_g": 130,
             "ingredientes": [
               "Huevo 125 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-21": {
-      "Comida": {
-        "almu": {
-          "tortellini_champinones": {
-            "nombre": "Tortellini",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tortellini 125 g",
-              "Champiñones 50 g",
-              "Jamón York 30 g",
-              "Cebolla 25 g",
-              "Queso 20 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-17."
           }
         },
         "fran": {
-          "tortellini_champinones": {
-            "nombre": "Tortellini",
-            "racion_g": 350,
+          "tortilla_francesa": {
+            "nombre": "Tortilla francesa · 180 g",
+            "racion_g": 180,
             "ingredientes": [
-              "Tortellini 175 g",
-              "Champiñones 70 g",
-              "Jamón York 45 g",
-              "Cebolla 35 g",
-              "Queso 25 g"
+              "Huevo 175 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-17."
           }
         }
       }
     },
-    "2026-11-27": {
+    "2026-12-18": {
       "Comida": {
         "almu": {
-          "tortellini_champinones": {
-            "nombre": "Tortellini",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tortellini 125 g",
-              "Champiñones 50 g",
-              "Jamón York 30 g",
-              "Cebolla 25 g",
-              "Queso 20 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "tortellini_champinones": {
-            "nombre": "Tortellini",
-            "racion_g": 350,
-            "ingredientes": [
-              "Tortellini 175 g",
-              "Champiñones 70 g",
-              "Jamón York 45 g",
-              "Cebolla 35 g",
-              "Queso 25 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-22": {
-      "Comida": {
-        "almu": {
-          "202611_arroz_marinera": {
-            "nombre": "Arroz a la marinera",
-            "racion_g": 350,
-            "ingredientes": [
-              "Arroz 115 g",
-              "Almejas frescas 70 g",
-              "Gambas 70 g",
-              "Sepia 70 g",
-              "Cebolla 35 g",
-              "Ajo sin cantidad prescrita"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "202611_arroz_marinera": {
-            "nombre": "Arroz a la marinera",
-            "racion_g": 450,
-            "ingredientes": [
-              "Arroz 145 g",
-              "Almejas frescas 85 g",
-              "Gambas 85 g",
-              "Sepia 85 g",
-              "Cebolla 45 g",
-              "Ajo sin cantidad indicada"
-            ],
-            "nota": "Arroz cocinado con el doble de agua (volumen) y reposo de 5 minutos Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-23": {
-      "Comida": {
-        "almu": {
-          "ensalada_patatas_atun": {
-            "nombre": "Ensalada de patatas y atún",
+          "garbanzos_arroz": {
+            "nombre": "Garbanzos con arroz · 300 g",
             "racion_g": 300,
             "ingredientes": [
-              "Patata 185 g",
-              "Atún 60 g",
-              "Huevo 50 g"
+              "Garbanzos 150 g",
+              "arroz 75 g",
+              "cebolla 50 g",
+              "ajo 10 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-18."
           }
         },
         "fran": {
-          "ensalada_patatas_atun": {
-            "nombre": "Ensalada de patatas y atún",
-            "racion_g": 450,
-            "ingredientes": [
-              "Patata 275 g",
-              "Atún 90 g",
-              "Huevo 75 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      },
-      "Cena": {
-        "almu": {
-          "jardinera": {
-            "nombre": "Verduras a la jardinera",
-            "racion_g": 250,
-            "ingredientes": [
-              "Patata 110 g",
-              "Guisantes 55 g",
-              "Zanahoria 45 g",
-              "Cebolla 35 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "jardinera": {
-            "nombre": "Verduras a la jardinera",
-            "racion_g": 250,
-            "ingredientes": [
-              "Patata 110 g",
-              "Guisantes 55 g",
-              "Zanahoria 45 g",
-              "Cebolla 35 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-12-02": {
-      "Comida": {
-        "almu": {
-          "ensalada_patatas_atun": {
-            "nombre": "Ensalada de patatas y atún",
-            "racion_g": 300,
-            "ingredientes": [
-              "Patata 185 g",
-              "Atún 60 g",
-              "Huevo 50 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "ensalada_patatas_atun": {
-            "nombre": "Ensalada de patatas y atún",
-            "racion_g": 450,
-            "ingredientes": [
-              "Patata 275 g",
-              "Atún 90 g",
-              "Huevo 75 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-24": {
-      "Cena": {
-        "almu": {
-          "crema_naranja": {
-            "nombre": "Crema naranja",
-            "racion_g": 250,
-            "ingredientes": [
-              "Calabaza 165 g",
-              "Zanahoria 85 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "crema_naranja": {
-            "nombre": "Crema naranja",
-            "racion_g": 300,
-            "ingredientes": [
-              "Calabaza 200 g",
-              "Zanahoria 100 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-25": {
-      "Comida": {
-        "almu": {
-          "tabouleh_quinoa": {
-            "nombre": "Tabulé de quinoa",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tabulé preparado 250 g; despiece en crudo no documentado"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "tabouleh_quinoa": {
-            "nombre": "Tabulé de quinoa",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tabulé preparado 250 g; despiece en crudo no documentado"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-12-01": {
-      "Comida": {
-        "almu": {
-          "tabouleh_quinoa": {
-            "nombre": "Tabulé de quinoa",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tabulé preparado 250 g; despiece en crudo no documentado"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "tabouleh_quinoa": {
-            "nombre": "Tabulé de quinoa",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tabulé preparado 250 g; despiece en crudo no documentado"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      },
-      "Cena": {
-        "almu": {
-          "tacos_pollo": {
-            "nombre": "Tacos de pollo",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tacos de pollo (preparado) 125 g",
-              "Pan sin gluten 50 g",
-              "Pechuga de pollo 30 g",
-              "Pimiento 30 g",
-              "Cebolla 10 g"
-            ],
-            "nota": "Preparado de tacos 125 g de composición no documentada, separado de pechuga de pollo 30 g; no se suman como pollo fresco. Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "tacos_pollo": {
-            "nombre": "Tacos de pollo",
-            "racion_g": 350,
-            "ingredientes": [
-              "Pechuga de pollo fresca 217 g",
-              "Pan integral 70 g",
-              "Pimiento 42 g",
-              "Cebolla 14 g"
-            ],
-            "nota": "Ración de tacos 350 g aprobada por el usuario; ingredientes orientativos de 217 g pollo + 70 g pan + 42 g pimiento + 14 g cebolla suman 343 g. Diferencia de 7 g pendiente. Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-26": {
-      "Comida": {
-        "almu": {
-          "tacos_pollo": {
-            "nombre": "Tacos de pollo",
-            "racion_g": 250,
-            "ingredientes": [
-              "Tacos de pollo (preparado) 125 g",
-              "Pan sin gluten 50 g",
-              "Pechuga de pollo 30 g",
-              "Pimiento 30 g",
-              "Cebolla 10 g"
-            ],
-            "nota": "Preparado de tacos 125 g de composición no documentada, separado de pechuga de pollo 30 g; no se suman como pollo fresco. Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "tacos_pollo": {
-            "nombre": "Tacos de pollo",
-            "racion_g": 350,
-            "ingredientes": [
-              "Pechuga de pollo fresca 217 g",
-              "Pan integral 70 g",
-              "Pimiento 42 g",
-              "Cebolla 14 g"
-            ],
-            "nota": "Ración de tacos 350 g aprobada por el usuario; ingredientes orientativos de 217 g pollo + 70 g pan + 42 g pimiento + 14 g cebolla suman 343 g. Diferencia de 7 g pendiente. Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-28": {
-      "Comida": {
-        "almu": {
-          "202611_patatas_guisadas": {
-            "nombre": "Patatas guisadas",
-            "racion_g": 250,
-            "ingredientes": [
-              "Patata 115 g",
-              "Tomate 55 g",
-              "Cebolla 55 g",
-              "Pimiento 25 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_huevo_escalfado": {
-            "nombre": "Huevo escalfado",
-            "racion_g": 60,
-            "ingredientes": [
-              "Huevo 60 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "202611_patatas_guisadas": {
-            "nombre": "Patatas guisadas",
+          "garbanzos_arroz": {
+            "nombre": "Garbanzos con arroz · 400 g",
             "racion_g": 400,
             "ingredientes": [
-              "Patatas 180 g",
-              "Tomate 90 g",
-              "Cebolla 90 g",
-              "Pimiento 35 g"
+              "Garbanzos 200 g",
+              "arroz 100 g",
+              "cebolla 70 g",
+              "ajo 10 g"
             ],
-            "nota": "Ajo y hierbas aromáticas mencionados en la elaboración, sin gramos Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_huevo_escalfado": {
-            "nombre": "Huevo escalfado",
-            "racion_g": 60,
-            "ingredientes": [
-              "Huevo 60 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-18."
           }
         }
       }
     },
-    "2026-11-29": {
+    "2026-12-19": {
       "Comida": {
         "almu": {
-          "202611_picadillo_patatas_atun": {
-            "nombre": "Picadillo de patatas con atún",
-            "racion_g": 250,
+          "verduras_asadas": {
+            "nombre": "Verduras asadas · 200 g",
+            "racion_g": 200,
             "ingredientes": [
-              "Patata hervida 85 g",
-              "Tomate 55 g",
-              "Huevo 50 g",
-              "Atún en aceite 30 g",
-              "Pimiento 25 g"
+              "Pimiento 90 g",
+              "tomate 55 g",
+              "cebolla 55 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-19."
           }
         },
         "fran": {
-          "202611_picadillo_patatas_atun": {
-            "nombre": "Picadillo de patatas con atún",
-            "racion_g": 400,
+          "verduras_asadas": {
+            "nombre": "Verduras asadas · 300 g",
+            "racion_g": 300,
             "ingredientes": [
-              "Patata hervida 140 g",
-              "Tomate 85 g",
-              "Huevo 80 g",
-              "Atún en aceite 50 g",
-              "Pimiento 45 g"
+              "Pimiento 135 g",
+              "tomate 80 g",
+              "cebolla 80 g"
             ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        }
-      }
-    },
-    "2026-11-30": {
-      "Comida": {
-        "almu": {
-          "202611_patatas_horno": {
-            "nombre": "Patatas al horno",
-            "racion_g": 200,
-            "ingredientes": [
-              "Patata 190 g",
-              "Aceite de oliva 10 g"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_pollo_curry": {
-            "nombre": "Pollo con curry",
-            "racion_g": 150,
-            "ingredientes": [
-              "Pechuga de pollo 105 g",
-              "Cebolla 45 g",
-              "Curry sin cantidad prescrita"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
-          }
-        },
-        "fran": {
-          "202611_patatas_horno": {
-            "nombre": "Patatas al horno",
-            "racion_g": 200,
-            "ingredientes": [
-              "Patatas 190 g",
-              "Aceite de oliva 10 g"
-            ],
-            "nota": "Con romero Ración histórica como referencia para este menú aprobado."
-          },
-          "202611_pollo_curry": {
-            "nombre": "Pollo con curry",
-            "racion_g": 200,
-            "ingredientes": [
-              "Pechuga de pollo 145 g",
-              "Cebolla 55 g",
-              "Curry sin gramos"
-            ],
-            "nota": "Ración histórica como referencia para este menú aprobado."
+            "nota": "Ración original de SEMANA 00 (31/08/2026–06/09/2026), repetida el 2026-12-19."
           }
         }
       }
